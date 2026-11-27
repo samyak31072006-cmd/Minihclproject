@@ -1,0 +1,7 @@
+# Ensure consistent line endings across macOS, Linux, and Windows
+* text=auto eol=lf
+*.sql text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.html text eol=lf

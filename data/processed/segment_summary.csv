@@ -1,0 +1,8 @@
+Segment,CustomerCount,TotalRevenue,AvgMonetary,MedianMonetary,AvgFrequency,AvgRecencyDays,AvgOrderValue,SingleOrderCustomers,CustomerSharePct,RevenueSharePct,RecommendedAction
+Champions,240,721605.75,3006.69,2822.66,9.7,22.5,310.91,0,20.0,45.02,"Recent, frequent, high-spend buyers; top loyalty and advocacy candidates."
+Loyal Customers,198,305770.07,1544.29,1407.48,5.02,68.9,314.32,0,16.5,19.08,Consistent repeat buyers with solid spend; ideal for upsell and VIP tiers.
+Potential Loyalists,211,100961.82,478.49,433.77,1.62,22.0,297.66,102,17.58,6.3,Recent buyers with 1-3 orders; prime target for second-order nurture.
+Need Attention,71,44785.56,630.78,685.01,2.62,77.2,245.82,6,5.92,2.79,Mid-recency customers showing early cooling; respond well to timely promos.
+At Risk,293,357850.79,1221.33,1145.77,3.85,187.0,330.06,0,24.42,22.33,Previously active/high-value customers who have not purchased recently.
+Hibernating,59,25613.27,434.12,459.95,1.86,146.3,232.85,13,4.92,1.6,"Low recency, low frequency, low spend; candidates for low-cost win-back."
+Lost,128,46146.51,360.52,345.44,1.45,274.4,255.91,72,10.67,2.88,Stalest recency and lowest engagement; suppress high-cost acquisition spend.

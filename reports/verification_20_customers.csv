@@ -1,0 +1,21 @@
+CustomerID,Manual_RecencyDays,Manual_Frequency,Manual_Monetary,Python_RFM_Code,SQL_RFM_Code,Python_Segment,SQL_Segment,Refund_Adjusted,Verification_Status
+C10001,12,1,100.0,511,511,Potential Loyalists,Potential Loyalists,False,PASS
+C10002,12,1,100.0,511,511,Potential Loyalists,Potential Loyalists,False,PASS
+C10007,90,1,100.0,311,311,Need Attention,Need Attention,False,PASS
+C10013,25,3,750.64,422,422,Potential Loyalists,Potential Loyalists,False,PASS
+C10022,25,4,1698.92,434,434,Loyal Customers,Loyal Customers,True,PASS
+C10035,252,2,453.05,112,112,Lost,Lost,True,PASS
+C10039,41,5,775.15,442,442,Potential Loyalists,Potential Loyalists,True,PASS
+C10051,127,2,974.42,213,213,At Risk,At Risk,True,PASS
+C10729,3,15,6164.09,555,555,Champions,Champions,False,PASS
+C10658,22,16,6139.48,555,555,Champions,Champions,False,PASS
+C10297,88,8,3441.11,355,355,Loyal Customers,Loyal Customers,False,PASS
+C10986,88,8,3026.05,355,355,Loyal Customers,Loyal Customers,True,PASS
+C10902,273,6,3293.23,145,145,At Risk,At Risk,False,PASS
+C10259,228,6,2989.0,145,145,At Risk,At Risk,True,PASS
+C11118,14,2,1546.63,524,524,Potential Loyalists,Potential Loyalists,False,PASS
+C10014,25,3,1355.68,424,424,Potential Loyalists,Potential Loyalists,False,PASS
+C10214,93,3,1328.28,324,324,Need Attention,Need Attention,False,PASS
+C11019,98,2,1301.37,324,324,Need Attention,Need Attention,True,PASS
+C11143,302,2,804.55,122,122,Lost,Lost,False,PASS
+C10978,336,1,793.81,112,112,Lost,Lost,False,PASS

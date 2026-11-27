@@ -1,0 +1,4 @@
+CustomerID,LastPurchaseDate,FirstPurchaseDate,Frequency,TotalItemsPurchased,GrossSpend,Country,PreferredChannel,RefundCount,RefundAmount,Monetary,RecencyDays,TenureDays,AvgOrderValue
+C99001,2025-10-26 18:00:00,2025-10-26 18:00:00,1,1,79.99,United Kingdom,Web Store,1,79.99,0.0,25,0,0.0
+C99002,2025-10-26 18:00:00,2025-10-26 18:00:00,1,1,79.99,United Kingdom,Web Store,1,79.99,0.0,25,0,0.0
+C99003,2025-10-26 18:00:00,2025-10-26 18:00:00,1,1,79.99,United Kingdom,Web Store,1,79.99,0.0,25,0,0.0

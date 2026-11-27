@@ -1,0 +1,1201 @@
+CustomerID,Country,PreferredChannel,FirstPurchaseDate,LastPurchaseDate,Segment
+C10729,United Kingdom,Mobile App,2024-11-21,2025-11-17,Champions
+C10658,United Kingdom,Web Store,2025-01-06,2025-10-29,Champions
+C10537,Canada,Mobile App,2024-11-21,2025-11-09,Champions
+C10795,France,Mobile App,2024-12-03,2025-11-02,Champions
+C11033,United Kingdom,Mobile App,2024-11-21,2025-11-02,Champions
+C10953,United States,Web Store,2024-11-21,2025-11-10,Champions
+C10723,Germany,Mobile App,2024-11-21,2025-11-17,Champions
+C10088,United States,Mobile App,2024-11-21,2025-10-24,Champions
+C10798,United Kingdom,Web Store,2025-01-30,2025-11-09,Champions
+C10818,United States,Web Store,2024-11-25,2025-10-30,Champions
+C10876,France,Web Store,2024-11-21,2025-11-06,Champions
+C10999,United Kingdom,Mobile App,2024-11-21,2025-10-16,Champions
+C10100,Canada,Mobile App,2024-11-21,2025-11-09,Champions
+C10706,Germany,Web Store,2024-12-07,2025-11-18,Champions
+C10960,France,Mobile App,2024-11-21,2025-10-31,Champions
+C11198,Netherlands,Web Store,2025-01-02,2025-11-01,Champions
+C10761,United Kingdom,Web Store,2024-12-08,2025-10-29,Champions
+C11178,United States,Web Store,2024-11-21,2025-10-28,Champions
+C10994,Canada,Web Store,2025-01-22,2025-11-15,Champions
+C10545,United Kingdom,Web Store,2024-12-02,2025-11-09,Champions
+C10645,United Kingdom,Web Store,2024-11-21,2025-10-24,Champions
+C10686,United Kingdom,Mobile App,2024-11-21,2025-10-19,Champions
+C10050,Germany,Mobile App,2024-11-21,2025-11-08,Champions
+C10513,United Kingdom,Web Store,2024-11-30,2025-11-05,Champions
+C10828,United Kingdom,Marketplace,2024-11-21,2025-10-27,Champions
+C10096,United Kingdom,Web Store,2024-12-20,2025-11-06,Champions
+C10380,France,Web Store,2024-12-26,2025-10-18,Champions
+C10839,France,Mobile App,2024-11-21,2025-10-30,Champions
+C10597,United States,Web Store,2025-01-06,2025-11-19,Champions
+C10280,Netherlands,Marketplace,2024-11-26,2025-11-19,Champions
+C10369,United States,Mobile App,2024-11-24,2025-10-30,Champions
+C10982,Netherlands,Mobile App,2024-12-07,2025-11-02,Champions
+C10384,Australia,Mobile App,2025-06-17,2025-10-21,Champions
+C10395,United States,Web Store,2024-11-21,2025-10-26,Champions
+C10860,United Kingdom,Web Store,2025-05-02,2025-11-14,Champions
+C10373,Canada,Mobile App,2024-11-21,2025-10-17,Champions
+C10554,United Kingdom,Mobile App,2024-11-21,2025-10-21,Champions
+C11115,United Kingdom,Web Store,2024-11-21,2025-10-26,Champions
+C10544,United Kingdom,Web Store,2024-11-21,2025-11-04,Champions
+C11119,Netherlands,Marketplace,2024-11-21,2025-11-01,Champions
+C10290,United States,Marketplace,2024-12-10,2025-11-14,Champions
+C10378,France,Mobile App,2024-11-21,2025-11-03,Champions
+C10908,Germany,Web Store,2024-11-21,2025-10-27,Champions
+C11142,United States,Mobile App,2024-11-23,2025-10-18,Champions
+C10739,Germany,Web Store,2025-01-13,2025-11-10,Champions
+C10240,Germany,Web Store,2024-11-29,2025-11-14,Champions
+C10671,Netherlands,Web Store,2024-11-21,2025-11-08,Champions
+C10883,United Kingdom,Web Store,2024-12-23,2025-10-30,Champions
+C10129,United States,Mobile App,2024-11-21,2025-10-17,Champions
+C10725,France,Web Store,2024-11-21,2025-10-22,Champions
+C10899,United Kingdom,Web Store,2024-12-18,2025-11-02,Champions
+C10958,Germany,Marketplace,2024-11-21,2025-10-31,Champions
+C10877,United Kingdom,Mobile App,2025-03-04,2025-11-14,Champions
+C10880,United Kingdom,Mobile App,2025-03-19,2025-11-15,Champions
+C10167,United Kingdom,Web Store,2024-11-21,2025-10-25,Champions
+C10518,France,Web Store,2024-11-21,2025-10-16,Champions
+C11064,United States,Marketplace,2025-02-25,2025-11-12,Champions
+C10565,United Kingdom,Marketplace,2025-01-01,2025-10-30,Champions
+C10807,Germany,Web Store,2025-02-26,2025-10-18,Champions
+C10905,France,Web Store,2025-01-09,2025-10-22,Champions
+C10753,United States,Web Store,2025-01-07,2025-11-18,Champions
+C10705,United Kingdom,Mobile App,2024-11-21,2025-10-29,Champions
+C10134,United States,Web Store,2025-03-17,2025-11-11,Champions
+C10406,United States,Web Store,2024-11-21,2025-11-12,Champions
+C10619,United Kingdom,Mobile App,2025-02-18,2025-11-13,Champions
+C10751,France,Web Store,2024-11-21,2025-10-20,Champions
+C10906,United Kingdom,Web Store,2025-04-16,2025-10-11,Champions
+C10922,United States,Mobile App,2025-02-19,2025-11-18,Champions
+C11122,United States,Web Store,2025-04-11,2025-11-09,Champions
+C11031,United Kingdom,Web Store,2025-03-20,2025-11-12,Champions
+C10801,United States,Mobile App,2024-11-21,2025-11-03,Champions
+C11133,United Kingdom,Web Store,2025-03-14,2025-11-07,Champions
+C10914,Canada,Web Store,2025-01-22,2025-11-05,Champions
+C11174,Germany,Mobile App,2024-12-17,2025-10-26,Champions
+C10813,United States,Mobile App,2024-12-10,2025-11-19,Champions
+C10858,United Kingdom,Web Store,2024-12-21,2025-11-05,Champions
+C10297,United States,Web Store,2025-01-15,2025-08-24,Loyal Customers
+C10903,Germany,Mobile App,2024-12-24,2025-11-04,Champions
+C10687,United States,Mobile App,2024-11-28,2025-10-16,Champions
+C11154,United States,Web Store,2025-04-07,2025-10-16,Champions
+C11069,United Kingdom,Web Store,2025-03-09,2025-10-20,Champions
+C10080,United Kingdom,Mobile App,2025-03-02,2025-11-04,Champions
+C10582,United Kingdom,Web Store,2025-02-20,2025-11-17,Champions
+C10977,Canada,Web Store,2025-02-28,2025-11-05,Champions
+C10064,Australia,Web Store,2025-02-08,2025-11-12,Champions
+C10902,United Kingdom,Marketplace,2024-11-21,2025-02-20,At Risk
+C10215,United States,Web Store,2025-03-28,2025-10-27,Champions
+C11117,Australia,Mobile App,2025-03-10,2025-11-08,Champions
+C10394,Germany,Mobile App,2025-04-17,2025-11-01,Champions
+C10180,United Kingdom,Web Store,2025-03-18,2025-11-01,Champions
+C10727,United Kingdom,Web Store,2025-03-13,2025-10-26,Champions
+C10477,Canada,Mobile App,2025-03-17,2025-10-20,Champions
+C10470,United Kingdom,Web Store,2025-01-19,2025-11-02,Champions
+C10925,United States,Web Store,2025-01-07,2025-11-09,Champions
+C10949,United Kingdom,Web Store,2024-12-03,2025-10-25,Champions
+C10322,United States,Web Store,2025-04-17,2025-10-17,Champions
+C10571,United States,Web Store,2025-04-15,2025-11-02,Champions
+C10787,United Kingdom,Web Store,2025-06-16,2025-11-04,Champions
+C11037,United States,Web Store,2025-05-25,2025-11-15,Champions
+C10848,France,Web Store,2025-04-16,2025-11-06,Champions
+C10098,France,Web Store,2024-11-21,2025-10-30,Champions
+C11088,United Kingdom,Web Store,2025-01-22,2025-11-14,Champions
+C10804,United Kingdom,Marketplace,2025-03-17,2025-11-14,Champions
+C10572,United Kingdom,Marketplace,2025-02-17,2025-10-06,Champions
+C10570,United Kingdom,Web Store,2025-04-08,2025-10-26,Champions
+C10540,United States,Mobile App,2025-02-18,2025-10-23,Champions
+C11125,France,Web Store,2024-11-21,2025-10-31,Champions
+C10986,United Kingdom,Web Store,2025-03-09,2025-08-24,Loyal Customers
+C10260,Australia,Mobile App,2025-02-02,2025-10-26,Champions
+C10027,Canada,Mobile App,2025-05-14,2025-10-07,Champions
+C10843,United Kingdom,Marketplace,2025-05-15,2025-10-23,Champions
+C11004,United Kingdom,Marketplace,2025-01-29,2025-11-16,Champions
+C10259,Netherlands,Web Store,2024-12-09,2025-04-06,At Risk
+C10073,Germany,Mobile App,2025-02-14,2025-11-12,Champions
+C10285,United Kingdom,Marketplace,2025-05-30,2025-10-14,Champions
+C11048,Germany,Web Store,2025-05-08,2025-11-14,Champions
+C10948,Germany,Marketplace,2025-02-18,2025-11-13,Champions
+C11068,France,Web Store,2025-03-09,2025-10-17,Champions
+C10748,United Kingdom,Web Store,2025-03-21,2025-11-16,Champions
+C11112,United Kingdom,Marketplace,2025-03-01,2025-11-07,Champions
+C11180,United States,Web Store,2025-03-12,2025-10-31,Champions
+C10347,United Kingdom,Mobile App,2025-04-09,2025-10-25,Champions
+C10255,United States,Mobile App,2024-11-21,2025-11-04,Champions
+C11016,Canada,Mobile App,2025-05-02,2025-10-03,Champions
+C10113,Germany,Web Store,2025-02-06,2025-11-01,Champions
+C10760,United Kingdom,Mobile App,2025-03-12,2025-08-17,Loyal Customers
+C10598,Germany,Web Store,2025-04-24,2025-11-13,Champions
+C10210,United Kingdom,Mobile App,2024-12-23,2025-11-08,Champions
+C10802,France,Web Store,2025-05-08,2025-10-15,Champions
+C10237,United States,Web Store,2025-05-04,2025-10-29,Champions
+C10560,United Kingdom,Web Store,2024-12-06,2025-04-28,At Risk
+C11086,United States,Mobile App,2025-04-25,2025-09-19,Loyal Customers
+C10263,United Kingdom,Web Store,2025-03-20,2025-10-21,Champions
+C10721,United States,Web Store,2025-05-08,2025-11-07,Champions
+C10197,United Kingdom,Web Store,2024-11-21,2025-03-16,At Risk
+C10274,United Kingdom,Web Store,2025-04-09,2025-10-26,Champions
+C11173,United States,Marketplace,2025-04-18,2025-09-07,Loyal Customers
+C11080,United Kingdom,Web Store,2025-05-22,2025-09-22,Loyal Customers
+C10333,United Kingdom,Mobile App,2025-01-19,2025-10-20,Champions
+C10392,United Kingdom,Web Store,2025-03-14,2025-10-26,Champions
+C10521,France,Marketplace,2025-04-22,2025-10-28,Champions
+C10468,United Kingdom,Web Store,2025-06-21,2025-10-17,Champions
+C11061,France,Marketplace,2025-04-08,2025-11-01,Champions
+C10965,United States,Web Store,2025-03-15,2025-11-01,Champions
+C10962,Germany,Mobile App,2025-04-10,2025-10-27,Champions
+C10551,United Kingdom,Mobile App,2025-01-23,2025-09-06,Loyal Customers
+C10983,United Kingdom,Mobile App,2025-07-05,2025-11-02,Champions
+C11092,United Kingdom,Web Store,2025-05-18,2025-11-04,Champions
+C10939,United Kingdom,Web Store,2025-03-25,2025-06-24,At Risk
+C10895,United States,Mobile App,2025-05-19,2025-08-28,Loyal Customers
+C10799,United States,Web Store,2024-12-24,2025-05-13,At Risk
+C10422,United Kingdom,Web Store,2025-03-09,2025-06-21,At Risk
+C10766,United States,Web Store,2025-03-20,2025-10-22,Champions
+C10641,Canada,Mobile App,2025-01-31,2025-06-27,At Risk
+C10262,United Kingdom,Web Store,2025-03-14,2025-08-18,Loyal Customers
+C10831,United States,Web Store,2025-05-07,2025-09-09,Loyal Customers
+C10391,Germany,Mobile App,2025-05-21,2025-10-08,Champions
+C11160,United Kingdom,Web Store,2025-03-27,2025-11-04,Champions
+C10486,Canada,Web Store,2025-08-02,2025-11-09,Champions
+C10849,United Kingdom,Web Store,2025-04-14,2025-10-30,Champions
+C10700,Netherlands,Web Store,2025-05-07,2025-11-07,Champions
+C11169,United Kingdom,Mobile App,2025-02-05,2025-09-03,Loyal Customers
+C10435,United States,Marketplace,2025-03-31,2025-10-04,Champions
+C11105,United Kingdom,Web Store,2025-06-15,2025-10-19,Champions
+C10412,United Kingdom,Mobile App,2025-04-02,2025-10-15,Champions
+C10722,United Kingdom,Mobile App,2025-06-06,2025-10-13,Champions
+C10587,Australia,Web Store,2025-03-25,2025-10-18,Champions
+C11107,Netherlands,Web Store,2025-01-27,2025-09-16,Loyal Customers
+C10455,United States,Web Store,2025-05-04,2025-10-09,Champions
+C10120,United States,Web Store,2025-04-18,2025-11-15,Champions
+C10310,France,Marketplace,2025-03-27,2025-09-05,Loyal Customers
+C11083,United Kingdom,Mobile App,2025-04-06,2025-10-16,Champions
+C10208,United Kingdom,Mobile App,2025-05-11,2025-10-05,Champions
+C10698,United States,Marketplace,2025-02-23,2025-08-29,Loyal Customers
+C10728,Canada,Web Store,2025-05-22,2025-08-16,Loyal Customers
+C10398,Canada,Web Store,2025-04-16,2025-09-04,Loyal Customers
+C10438,United Kingdom,Mobile App,2025-04-02,2025-11-13,Champions
+C11120,United Kingdom,Web Store,2025-04-24,2025-11-04,Champions
+C10085,United Kingdom,Marketplace,2025-04-11,2025-09-26,Loyal Customers
+C10810,United Kingdom,Web Store,2025-04-20,2025-10-13,Champions
+C10482,United States,Web Store,2025-05-16,2025-10-28,Champions
+C10117,United Kingdom,Web Store,2025-03-25,2025-09-17,Loyal Customers
+C10320,United Kingdom,Web Store,2025-05-21,2025-09-17,Loyal Customers
+C10511,United States,Web Store,2025-03-30,2025-11-18,Champions
+C10115,France,Web Store,2025-03-23,2025-09-18,Loyal Customers
+C10450,France,Mobile App,2025-01-18,2025-08-19,Loyal Customers
+C11101,United Kingdom,Mobile App,2025-04-07,2025-08-24,Loyal Customers
+C11000,Australia,Marketplace,2025-04-12,2025-11-18,Champions
+C10448,United Kingdom,Mobile App,2025-05-21,2025-10-22,Champions
+C11071,United States,Marketplace,2025-05-24,2025-10-18,Champions
+C11191,France,Web Store,2025-06-06,2025-11-07,Champions
+C11060,United Kingdom,Web Store,2025-05-02,2025-10-30,Champions
+C10586,United Kingdom,Mobile App,2025-01-17,2025-08-30,Loyal Customers
+C10163,United Kingdom,Mobile App,2025-05-16,2025-09-04,Loyal Customers
+C10048,United Kingdom,Marketplace,2025-05-01,2025-09-21,Loyal Customers
+C10600,United Kingdom,Web Store,2025-05-17,2025-11-04,Champions
+C10783,Germany,Web Store,2025-01-03,2025-05-10,At Risk
+C11153,United States,Mobile App,2025-02-03,2025-05-05,At Risk
+C10063,United Kingdom,Web Store,2025-04-25,2025-10-17,Champions
+C10352,United Kingdom,Web Store,2025-02-22,2025-10-05,Champions
+C10827,United Kingdom,Mobile App,2025-01-01,2025-08-18,Loyal Customers
+C11044,United Kingdom,Mobile App,2024-12-28,2025-08-24,Loyal Customers
+C10552,Germany,Web Store,2025-01-25,2025-09-11,Loyal Customers
+C10737,United Kingdom,Web Store,2025-04-23,2025-09-30,Champions
+C10857,United Kingdom,Marketplace,2025-02-11,2025-09-01,Loyal Customers
+C11085,United States,Web Store,2025-05-02,2025-10-25,Champions
+C10654,United Kingdom,Marketplace,2025-02-24,2025-09-11,Loyal Customers
+C11147,United Kingdom,Web Store,2025-04-22,2025-10-31,Champions
+C10525,Australia,Web Store,2025-06-02,2025-09-21,Loyal Customers
+C11055,United States,Marketplace,2025-04-28,2025-09-03,Loyal Customers
+C10193,Canada,Mobile App,2025-04-30,2025-10-19,Champions
+C10037,United Kingdom,Web Store,2025-04-09,2025-10-30,Champions
+C10531,United States,Web Store,2025-03-11,2025-11-05,Champions
+C10374,Canada,Web Store,2025-05-12,2025-09-07,Loyal Customers
+C10604,United States,Mobile App,2025-04-13,2025-08-19,Loyal Customers
+C10823,United Kingdom,Web Store,2025-04-02,2025-10-25,Champions
+C10030,United Kingdom,Web Store,2025-04-13,2025-09-17,Loyal Customers
+C10655,United Kingdom,Mobile App,2025-05-26,2025-10-13,Champions
+C10769,United Kingdom,Web Store,2024-11-21,2025-02-19,At Risk
+C10246,Germany,Web Store,2025-02-23,2025-05-11,At Risk
+C10311,United Kingdom,Web Store,2024-11-21,2025-04-09,At Risk
+C10579,United States,Web Store,2025-05-04,2025-09-06,Loyal Customers
+C10665,United Kingdom,Web Store,2025-05-02,2025-09-08,Loyal Customers
+C10488,United Kingdom,Web Store,2025-05-23,2025-10-20,Champions
+C10494,United Kingdom,Web Store,2025-06-04,2025-11-05,Champions
+C10424,Australia,Marketplace,2024-11-21,2025-03-03,At Risk
+C10253,United States,Mobile App,2025-03-13,2025-11-08,Champions
+C10200,United Kingdom,Web Store,2025-04-16,2025-08-19,Loyal Customers
+C11099,United Kingdom,Web Store,2024-12-21,2025-04-02,At Risk
+C11149,United Kingdom,Mobile App,2025-05-15,2025-09-01,Loyal Customers
+C10871,United Kingdom,Marketplace,2025-06-11,2025-08-15,Loyal Customers
+C10918,United Kingdom,Web Store,2025-02-26,2025-09-08,Loyal Customers
+C10103,Germany,Mobile App,2025-06-02,2025-11-06,Champions
+C10926,United Kingdom,Mobile App,2025-07-02,2025-10-30,Champions
+C10803,Germany,Mobile App,2025-05-12,2025-10-14,Champions
+C10563,United Kingdom,Mobile App,2025-03-31,2025-11-10,Champions
+C10707,Australia,Web Store,2024-11-21,2025-05-03,At Risk
+C10830,Germany,Web Store,2025-04-22,2025-09-16,Loyal Customers
+C10319,United States,Web Store,2025-02-11,2025-08-17,Loyal Customers
+C10058,United Kingdom,Web Store,2025-05-09,2025-10-28,Champions
+C11038,United States,Mobile App,2025-05-27,2025-07-11,At Risk
+C10250,United Kingdom,Web Store,2024-11-21,2025-03-18,At Risk
+C10870,United Kingdom,Web Store,2025-04-12,2025-10-25,Champions
+C10441,United States,Marketplace,2025-04-14,2025-08-23,Loyal Customers
+C10024,Germany,Web Store,2025-03-10,2025-09-26,Loyal Customers
+C11159,France,Web Store,2024-12-12,2025-04-24,At Risk
+C10888,Germany,Web Store,2024-12-07,2025-05-05,At Risk
+C10133,United Kingdom,Web Store,2024-11-21,2025-03-09,At Risk
+C10393,Australia,Marketplace,2025-07-10,2025-10-25,Loyal Customers
+C10493,Netherlands,Web Store,2024-11-21,2025-02-21,At Risk
+C10139,United States,Mobile App,2025-05-21,2025-11-03,Champions
+C10368,United States,Mobile App,2025-03-22,2025-08-30,Loyal Customers
+C10930,Australia,Web Store,2025-02-21,2025-06-25,At Risk
+C10824,United Kingdom,Marketplace,2025-06-06,2025-11-12,Champions
+C11189,France,Marketplace,2025-01-16,2025-10-19,Champions
+C10135,United States,Web Store,2025-06-02,2025-10-14,Champions
+C10317,Germany,Web Store,2025-05-14,2025-10-16,Champions
+C10699,United States,Mobile App,2025-02-11,2025-06-09,At Risk
+C10838,Canada,Web Store,2025-04-26,2025-10-30,Champions
+C11183,United Kingdom,Web Store,2025-05-09,2025-11-17,Champions
+C10672,France,Mobile App,2024-11-21,2025-03-16,At Risk
+C11148,Germany,Mobile App,2025-04-19,2025-11-11,Champions
+C10293,United Kingdom,Web Store,2025-04-24,2025-09-05,Loyal Customers
+C10759,Germany,Web Store,2025-07-19,2025-10-25,Champions
+C10475,United States,Marketplace,2025-06-06,2025-10-09,Champions
+C10931,United Kingdom,Web Store,2025-03-26,2025-06-25,At Risk
+C11003,Germany,Web Store,2025-08-12,2025-11-04,Champions
+C10840,United Kingdom,Web Store,2025-06-08,2025-09-10,Loyal Customers
+C10362,Canada,Web Store,2025-04-05,2025-10-19,Champions
+C10733,United Kingdom,Mobile App,2025-06-16,2025-10-17,Champions
+C10107,United States,Web Store,2025-07-19,2025-10-21,Champions
+C10740,United States,Mobile App,2024-11-21,2025-02-27,At Risk
+C10257,Canada,Web Store,2025-06-01,2025-09-24,Loyal Customers
+C10109,United Kingdom,Marketplace,2025-05-05,2025-08-24,Loyal Customers
+C10266,United Kingdom,Web Store,2025-05-19,2025-09-13,Loyal Customers
+C10480,United Kingdom,Web Store,2025-06-07,2025-10-23,Champions
+C10104,Germany,Web Store,2025-07-09,2025-10-26,Champions
+C10956,United States,Web Store,2025-04-15,2025-09-12,Loyal Customers
+C11161,United States,Web Store,2024-11-21,2025-03-20,At Risk
+C10605,United Kingdom,Marketplace,2024-11-21,2025-03-23,At Risk
+C10385,France,Web Store,2025-07-06,2025-08-08,At Risk
+C10046,United States,Web Store,2025-05-22,2025-11-03,Champions
+C10045,Canada,Marketplace,2025-03-13,2025-06-14,At Risk
+C11007,United Kingdom,Mobile App,2025-07-30,2025-09-19,Loyal Customers
+C10829,France,Web Store,2025-07-07,2025-10-01,Champions
+C11027,United Kingdom,Web Store,2025-05-28,2025-08-25,Loyal Customers
+C10873,United Kingdom,Mobile App,2025-04-27,2025-09-11,Loyal Customers
+C10543,United Kingdom,Web Store,2025-01-07,2025-06-09,At Risk
+C10684,United Kingdom,Marketplace,2025-06-09,2025-10-19,Champions
+C10936,United Kingdom,Marketplace,2024-11-21,2025-04-02,At Risk
+C10226,United Kingdom,Mobile App,2025-05-16,2025-10-11,Champions
+C11158,United Kingdom,Web Store,2025-04-28,2025-08-24,Loyal Customers
+C10451,United Kingdom,Marketplace,2025-06-01,2025-09-21,Loyal Customers
+C10123,United States,Web Store,2025-06-21,2025-09-19,Loyal Customers
+C10590,United States,Mobile App,2025-09-09,2025-11-03,Loyal Customers
+C11171,Australia,Web Store,2025-08-10,2025-09-22,Loyal Customers
+C10896,United States,Mobile App,2025-05-15,2025-08-31,Loyal Customers
+C10066,United Kingdom,Web Store,2025-05-15,2025-10-18,Champions
+C10678,United Kingdom,Mobile App,2025-01-18,2025-05-05,At Risk
+C10128,France,Web Store,2025-04-06,2025-06-28,At Risk
+C10510,United Kingdom,Web Store,2025-06-08,2025-10-10,Champions
+C10765,United Kingdom,Web Store,2025-07-26,2025-10-27,Champions
+C10657,United Kingdom,Mobile App,2024-12-15,2025-02-26,At Risk
+C11114,France,Web Store,2025-04-15,2025-10-23,Champions
+C10841,United Kingdom,Mobile App,2025-03-13,2025-10-04,Champions
+C10620,United Kingdom,Web Store,2025-06-26,2025-10-05,Champions
+C10386,Canada,Mobile App,2025-01-09,2025-04-30,At Risk
+C10365,France,Web Store,2025-04-11,2025-09-28,Loyal Customers
+C10791,France,Mobile App,2025-06-07,2025-08-25,Loyal Customers
+C10377,Australia,Web Store,2025-05-02,2025-10-10,Champions
+C10089,United Kingdom,Mobile App,2025-06-07,2025-09-16,Loyal Customers
+C10474,United Kingdom,Marketplace,2025-05-27,2025-09-07,Loyal Customers
+C10421,United Kingdom,Marketplace,2025-06-21,2025-11-18,Champions
+C10405,United Kingdom,Web Store,2025-05-29,2025-10-24,Champions
+C10814,United Kingdom,Web Store,2025-07-10,2025-10-20,Champions
+C11175,United Kingdom,Web Store,2025-04-18,2025-10-17,Champions
+C10078,France,Web Store,2025-04-25,2025-09-22,Loyal Customers
+C10549,United Kingdom,Mobile App,2025-07-26,2025-11-16,Champions
+C10695,France,Web Store,2025-07-10,2025-10-07,Champions
+C10800,United States,Web Store,2025-04-10,2025-10-14,Champions
+C10047,Canada,Marketplace,2025-07-09,2025-09-24,Loyal Customers
+C10108,United Kingdom,Web Store,2025-01-11,2025-06-23,At Risk
+C10432,United Kingdom,Web Store,2025-06-07,2025-10-31,Champions
+C10650,United Kingdom,Web Store,2025-07-15,2025-09-10,Loyal Customers
+C10025,United States,Web Store,2025-04-16,2025-07-08,At Risk
+C10022,Australia,Web Store,2025-07-19,2025-10-26,Loyal Customers
+C10312,United Kingdom,Web Store,2025-02-25,2025-06-23,At Risk
+C10594,United Kingdom,Mobile App,2025-02-12,2025-03-27,At Risk
+C10419,United Kingdom,Web Store,2025-03-18,2025-08-29,Loyal Customers
+C10137,United States,Web Store,2025-07-05,2025-09-09,Loyal Customers
+C10692,United States,Web Store,2025-04-24,2025-09-27,Loyal Customers
+C10781,United Kingdom,Web Store,2025-05-15,2025-08-04,At Risk
+C10529,Germany,Web Store,2025-06-09,2025-09-03,Loyal Customers
+C11065,United States,Web Store,2025-04-28,2025-08-27,Loyal Customers
+C10910,United Kingdom,Web Store,2025-06-05,2025-09-08,Loyal Customers
+C10350,United States,Web Store,2025-04-17,2025-07-03,At Risk
+C10755,United States,Web Store,2025-05-26,2025-08-08,At Risk
+C10382,United Kingdom,Web Store,2025-02-23,2025-05-31,At Risk
+C10244,United Kingdom,Mobile App,2025-03-28,2025-06-05,At Risk
+C11096,France,Marketplace,2025-04-11,2025-08-19,Loyal Customers
+C10354,United Kingdom,Mobile App,2025-05-06,2025-10-05,Champions
+C10913,United Kingdom,Web Store,2024-12-05,2025-03-22,At Risk
+C10444,Germany,Web Store,2025-06-25,2025-10-27,Champions
+C11100,Netherlands,Web Store,2025-06-04,2025-09-14,Loyal Customers
+C10612,Germany,Marketplace,2024-11-22,2025-03-17,At Risk
+C10281,United Kingdom,Web Store,2025-02-07,2025-05-06,At Risk
+C11176,United States,Web Store,2025-07-22,2025-11-03,Champions
+C10298,United Kingdom,Web Store,2025-05-14,2025-07-24,At Risk
+C10613,United States,Web Store,2025-05-09,2025-09-14,Loyal Customers
+C10358,United States,Web Store,2025-01-09,2025-06-02,At Risk
+C10105,United States,Marketplace,2025-04-21,2025-09-12,Loyal Customers
+C11184,Australia,Web Store,2025-02-02,2025-05-11,At Risk
+C10040,United Kingdom,Mobile App,2024-11-23,2025-05-17,At Risk
+C10666,United Kingdom,Mobile App,2025-02-08,2025-04-13,At Risk
+C10213,United Kingdom,Marketplace,2025-06-02,2025-09-08,Loyal Customers
+C10267,United Kingdom,Web Store,2025-06-05,2025-09-14,Loyal Customers
+C10890,United Kingdom,Mobile App,2025-06-27,2025-11-04,Champions
+C10675,Germany,Mobile App,2025-05-10,2025-05-28,At Risk
+C11095,United Kingdom,Web Store,2025-06-10,2025-07-19,At Risk
+C10530,United Kingdom,Mobile App,2024-11-28,2025-04-14,At Risk
+C11104,United Kingdom,Web Store,2025-03-13,2025-05-17,At Risk
+C10498,Canada,Marketplace,2025-07-28,2025-09-21,Loyal Customers
+C10533,United States,Mobile App,2025-05-29,2025-10-04,Champions
+C11186,Canada,Marketplace,2025-06-13,2025-09-11,Loyal Customers
+C11135,Germany,Web Store,2025-05-09,2025-08-03,At Risk
+C10229,United Kingdom,Mobile App,2025-04-15,2025-11-04,Champions
+C10652,Australia,Web Store,2025-02-14,2025-04-12,At Risk
+C11144,United Kingdom,Mobile App,2025-07-08,2025-11-03,Champions
+C10559,United States,Marketplace,2025-05-25,2025-07-12,At Risk
+C10130,Germany,Web Store,2024-11-21,2025-03-29,At Risk
+C11103,United States,Mobile App,2024-11-21,2025-02-26,At Risk
+C10959,Canada,Web Store,2025-05-25,2025-08-17,Loyal Customers
+C10307,United States,Mobile App,2025-07-02,2025-10-21,Champions
+C11165,United States,Web Store,2024-12-15,2025-02-27,At Risk
+C11118,Australia,Web Store,2025-10-15,2025-11-06,Potential Loyalists
+C10376,United Kingdom,Web Store,2025-04-13,2025-10-07,Champions
+C10173,Netherlands,Marketplace,2025-06-15,2025-09-12,Loyal Customers
+C10425,United Kingdom,Mobile App,2025-05-14,2025-07-11,At Risk
+C10174,Germany,Web Store,2025-07-26,2025-10-20,Champions
+C10875,United Kingdom,Marketplace,2025-06-09,2025-10-19,Champions
+C11087,France,Web Store,2025-01-14,2025-06-15,At Risk
+C10694,United States,Web Store,2025-03-09,2025-08-20,Loyal Customers
+C10356,France,Mobile App,2025-04-17,2025-06-27,At Risk
+C11030,Germany,Mobile App,2025-06-18,2025-10-27,Champions
+C10670,France,Web Store,2025-08-04,2025-10-23,Champions
+C10252,Canada,Mobile App,2025-01-03,2025-04-24,At Risk
+C10171,United Kingdom,Mobile App,2025-06-11,2025-09-06,Loyal Customers
+C10182,Germany,Web Store,2025-06-10,2025-07-22,At Risk
+C10644,Australia,Web Store,2025-02-05,2025-05-19,At Risk
+C10031,United Kingdom,Mobile App,2024-11-21,2025-02-17,At Risk
+C11193,Australia,Marketplace,2024-11-21,2025-02-11,At Risk
+C10601,France,Web Store,2024-12-05,2025-04-04,At Risk
+C10270,United Kingdom,Mobile App,2025-06-08,2025-09-19,Loyal Customers
+C11192,United Kingdom,Web Store,2025-04-29,2025-07-13,At Risk
+C10891,United States,Mobile App,2025-05-11,2025-09-24,Loyal Customers
+C10676,France,Mobile App,2025-06-06,2025-09-06,Loyal Customers
+C10625,Germany,Web Store,2025-04-14,2025-09-10,Loyal Customers
+C10408,Australia,Mobile App,2024-11-21,2025-04-15,At Risk
+C10453,Germany,Web Store,2025-03-05,2025-09-01,Loyal Customers
+C10198,United Kingdom,Web Store,2025-06-08,2025-11-02,Champions
+C11089,United Kingdom,Web Store,2025-07-25,2025-11-09,Champions
+C10963,United Kingdom,Web Store,2025-02-09,2025-05-22,At Risk
+C10928,United States,Web Store,2025-02-12,2025-05-21,At Risk
+C10185,United States,Mobile App,2025-05-29,2025-09-10,Loyal Customers
+C10566,United States,Web Store,2025-04-24,2025-09-18,Loyal Customers
+C10866,United Kingdom,Web Store,2025-07-01,2025-08-01,At Risk
+C10459,United Kingdom,Mobile App,2025-06-28,2025-10-23,Champions
+C10709,United Kingdom,Web Store,2025-07-31,2025-10-27,Champions
+C11041,United Kingdom,Mobile App,2025-06-16,2025-07-26,At Risk
+C10502,Germany,Web Store,2025-05-09,2025-08-25,Loyal Customers
+C10842,United States,Web Store,2024-11-29,2025-02-03,At Risk
+C10228,United States,Web Store,2024-12-08,2025-03-01,At Risk
+C10418,Canada,Marketplace,2025-03-16,2025-05-10,At Risk
+C10292,Australia,Mobile App,2025-03-31,2025-06-01,At Risk
+C10409,Germany,Mobile App,2024-11-21,2025-02-08,At Risk
+C10273,United Kingdom,Web Store,2025-06-09,2025-10-18,Loyal Customers
+C10630,France,Mobile App,2025-02-20,2025-05-06,At Risk
+C11194,United States,Mobile App,2024-11-21,2025-03-03,At Risk
+C10691,United States,Web Store,2024-12-18,2025-03-01,At Risk
+C10033,Canada,Mobile App,2025-02-02,2025-05-10,At Risk
+C10308,United States,Web Store,2025-07-03,2025-09-05,Loyal Customers
+C10309,France,Web Store,2025-03-13,2025-07-06,At Risk
+C10815,Australia,Web Store,2025-06-08,2025-08-24,Loyal Customers
+C11009,Canada,Marketplace,2025-01-07,2025-03-17,At Risk
+C10074,United Kingdom,Mobile App,2025-04-04,2025-08-20,Loyal Customers
+C10341,United States,Web Store,2025-07-09,2025-09-03,Loyal Customers
+C11109,Australia,Mobile App,2024-12-04,2025-02-16,At Risk
+C10616,United Kingdom,Mobile App,2025-05-23,2025-08-15,Loyal Customers
+C10991,France,Marketplace,2025-03-18,2025-06-08,At Risk
+C10716,Germany,Marketplace,2025-01-19,2025-03-07,At Risk
+C10158,United States,Mobile App,2025-01-31,2025-05-26,At Risk
+C10724,Netherlands,Web Store,2024-12-15,2025-05-18,At Risk
+C11077,United Kingdom,Web Store,2025-02-15,2025-06-16,At Risk
+C11127,France,Web Store,2025-04-24,2025-09-29,Champions
+C10964,United States,Mobile App,2025-06-07,2025-07-20,At Risk
+C11006,United States,Web Store,2025-08-16,2025-09-29,Loyal Customers
+C10243,United Kingdom,Marketplace,2025-05-14,2025-07-08,At Risk
+C10764,United Kingdom,Web Store,2025-05-06,2025-07-13,At Risk
+C10812,United States,Mobile App,2025-07-27,2025-10-30,Champions
+C10426,United Kingdom,Mobile App,2025-07-08,2025-08-17,Loyal Customers
+C10894,United States,Marketplace,2025-01-22,2025-05-06,At Risk
+C10014,United States,Mobile App,2025-09-17,2025-10-26,Potential Loyalists
+C10449,United Kingdom,Mobile App,2025-01-31,2025-03-28,At Risk
+C10268,United States,Web Store,2025-07-06,2025-09-16,Loyal Customers
+C10272,France,Marketplace,2025-02-22,2025-06-02,At Risk
+C10251,United Kingdom,Web Store,2025-06-16,2025-10-29,Champions
+C11022,United Kingdom,Web Store,2025-02-07,2025-06-08,At Risk
+C10682,United Kingdom,Web Store,2025-01-01,2025-03-20,At Risk
+C10388,United Kingdom,Mobile App,2025-05-25,2025-08-29,Loyal Customers
+C10704,United Kingdom,Web Store,2025-06-04,2025-08-17,Loyal Customers
+C11150,United Kingdom,Web Store,2025-05-17,2025-07-03,At Risk
+C10606,United States,Web Store,2025-04-04,2025-07-20,At Risk
+C10083,United States,Web Store,2025-10-05,2025-11-15,Potential Loyalists
+C10302,United Kingdom,Web Store,2025-01-04,2025-04-01,At Risk
+C10214,United States,Web Store,2025-07-11,2025-08-19,Need Attention
+C10018,Canada,Web Store,2025-09-26,2025-10-26,Potential Loyalists
+C10809,United States,Mobile App,2025-05-27,2025-09-24,Loyal Customers
+C10969,United Kingdom,Mobile App,2025-07-24,2025-10-01,Champions
+C11002,United Kingdom,Web Store,2025-01-25,2025-03-15,At Risk
+C10972,United Kingdom,Web Store,2025-01-25,2025-06-02,At Risk
+C11062,United States,Mobile App,2025-07-13,2025-09-14,Loyal Customers
+C10211,France,Web Store,2024-11-21,2025-04-14,At Risk
+C10924,United Kingdom,Web Store,2025-05-30,2025-08-21,Loyal Customers
+C10357,Australia,Mobile App,2025-07-04,2025-08-19,Loyal Customers
+C11098,France,Web Store,2025-06-22,2025-09-23,Loyal Customers
+C10865,Australia,Marketplace,2024-11-21,2025-05-18,At Risk
+C11019,Australia,Web Store,2025-07-19,2025-08-14,Need Attention
+C10712,United Kingdom,Web Store,2025-05-07,2025-09-22,Loyal Customers
+C10370,United Kingdom,Web Store,2025-07-02,2025-08-26,Loyal Customers
+C10567,United Kingdom,Marketplace,2025-07-21,2025-09-06,Loyal Customers
+C10689,Netherlands,Mobile App,2025-01-26,2025-05-22,At Risk
+C10907,Germany,Web Store,2025-06-15,2025-08-10,At Risk
+C10057,United States,Web Store,2025-07-04,2025-10-28,Champions
+C10677,United Kingdom,Web Store,2025-06-23,2025-08-13,Loyal Customers
+C11113,United Kingdom,Web Store,2025-04-23,2025-06-24,At Risk
+C10427,United Kingdom,Mobile App,2025-04-14,2025-10-16,Champions
+C10745,France,Web Store,2025-07-13,2025-10-18,Loyal Customers
+C10481,United Kingdom,Mobile App,2024-11-21,2025-02-07,At Risk
+C11199,United Kingdom,Web Store,2024-11-21,2025-02-18,At Risk
+C10738,United States,Marketplace,2025-08-15,2025-10-12,Loyal Customers
+C10188,United States,Web Store,2025-01-14,2025-05-04,At Risk
+C10995,United Kingdom,Mobile App,2025-07-19,2025-10-20,Loyal Customers
+C10361,United States,Web Store,2025-05-12,2025-07-02,At Risk
+C10029,United States,Web Store,2025-06-19,2025-10-01,Loyal Customers
+C10941,United Kingdom,Web Store,2025-05-16,2025-08-04,At Risk
+C10420,United States,Mobile App,2025-04-22,2025-07-17,At Risk
+C10659,United States,Web Store,2025-06-10,2025-09-15,Loyal Customers
+C10603,United Kingdom,Mobile App,2025-08-03,2025-09-20,Loyal Customers
+C10826,United Kingdom,Web Store,2025-06-30,2025-09-26,Loyal Customers
+C10209,United Kingdom,Mobile App,2025-01-28,2025-03-13,At Risk
+C10489,United Kingdom,Marketplace,2025-04-27,2025-08-08,At Risk
+C10869,United States,Web Store,2025-07-22,2025-09-23,Loyal Customers
+C10981,United States,Marketplace,2025-03-30,2025-05-24,At Risk
+C10172,Germany,Mobile App,2024-12-01,2025-03-12,At Risk
+C10789,Germany,Web Store,2025-06-28,2025-09-26,Loyal Customers
+C10820,United Kingdom,Web Store,2025-05-29,2025-08-04,At Risk
+C10987,Australia,Marketplace,2025-01-16,2025-01-29,At Risk
+C10106,United Kingdom,Web Store,2025-02-13,2025-05-13,At Risk
+C10507,France,Mobile App,2025-02-23,2025-05-06,At Risk
+C10638,United Kingdom,Web Store,2024-11-21,2025-04-01,At Risk
+C10696,Germany,Web Store,2025-08-03,2025-09-16,Loyal Customers
+C10032,United States,Web Store,2025-07-13,2025-10-22,Loyal Customers
+C10381,Germany,Web Store,2025-05-16,2025-09-08,Loyal Customers
+C11010,United States,Marketplace,2025-02-12,2025-05-15,At Risk
+C10087,United Kingdom,Web Store,2025-06-30,2025-10-21,Loyal Customers
+C10515,United Kingdom,Mobile App,2024-11-27,2025-02-20,At Risk
+C11177,United Kingdom,Web Store,2025-05-28,2025-08-02,At Risk
+C10595,United States,Marketplace,2025-05-31,2025-09-05,Loyal Customers
+C10417,United States,Web Store,2025-03-28,2025-08-30,Loyal Customers
+C10897,United Kingdom,Mobile App,2025-06-11,2025-07-12,At Risk
+C10522,Germany,Marketplace,2025-04-09,2025-05-20,At Risk
+C10583,United Kingdom,Mobile App,2025-06-05,2025-07-28,At Risk
+C10710,United Kingdom,Marketplace,2025-08-04,2025-09-28,Loyal Customers
+C10768,Australia,Web Store,2025-04-21,2025-06-17,At Risk
+C10360,United Kingdom,Web Store,2025-07-18,2025-11-03,Loyal Customers
+C10095,United States,Marketplace,2025-05-25,2025-09-20,Loyal Customers
+C10562,France,Marketplace,2025-03-13,2025-04-20,At Risk
+C10713,United Kingdom,Mobile App,2025-07-14,2025-09-26,Loyal Customers
+C10628,Germany,Marketplace,2025-04-03,2025-05-14,At Risk
+C11093,United Kingdom,Web Store,2025-05-09,2025-08-19,Loyal Customers
+C10465,United States,Web Store,2025-04-20,2025-07-01,At Risk
+C10864,United States,Mobile App,2025-01-17,2025-03-21,At Risk
+C10150,United States,Mobile App,2025-04-13,2025-05-17,At Risk
+C10242,Germany,Web Store,2025-05-07,2025-07-01,At Risk
+C10299,Canada,Web Store,2025-06-22,2025-09-10,Loyal Customers
+C11163,United States,Web Store,2025-04-18,2025-09-01,Loyal Customers
+C10265,United States,Mobile App,2025-05-12,2025-06-25,At Risk
+C10503,United States,Web Store,2025-05-17,2025-08-30,Loyal Customers
+C10428,France,Mobile App,2025-10-17,2025-11-04,Potential Loyalists
+C10204,United States,Web Store,2025-03-04,2025-05-21,At Risk
+C10070,United Kingdom,Web Store,2025-05-08,2025-07-14,At Risk
+C11097,Australia,Mobile App,2025-07-13,2025-10-08,Loyal Customers
+C11054,United Kingdom,Web Store,2025-01-17,2025-04-21,At Risk
+C10081,United Kingdom,Web Store,2025-06-02,2025-08-28,Loyal Customers
+C10157,France,Mobile App,2025-04-18,2025-08-06,At Risk
+C10075,United States,Mobile App,2025-05-22,2025-06-23,At Risk
+C10328,United Kingdom,Marketplace,2025-02-17,2025-04-20,At Risk
+C11102,United Kingdom,Mobile App,2025-05-29,2025-07-21,At Risk
+C10346,Germany,Web Store,2024-12-26,2025-02-22,At Risk
+C10256,Canada,Mobile App,2024-12-02,2025-03-11,At Risk
+C10970,United Kingdom,Web Store,2025-08-10,2025-11-03,Loyal Customers
+C10434,United States,Web Store,2025-01-31,2025-06-27,At Risk
+C10668,United Kingdom,Marketplace,2025-01-31,2025-05-20,At Risk
+C10110,United States,Mobile App,2025-02-18,2025-06-08,At Risk
+C11155,United Kingdom,Web Store,2024-11-21,2025-02-15,At Risk
+C10026,United States,Web Store,2025-07-02,2025-08-05,At Risk
+C10856,United Kingdom,Web Store,2025-09-18,2025-10-29,Potential Loyalists
+C10639,United States,Web Store,2025-06-21,2025-07-26,At Risk
+C10627,Canada,Web Store,2025-07-26,2025-09-08,Loyal Customers
+C10788,United Kingdom,Web Store,2025-05-21,2025-07-25,At Risk
+C10223,United States,Mobile App,2025-04-04,2025-07-10,At Risk
+C10097,United Kingdom,Web Store,2025-07-02,2025-10-06,Loyal Customers
+C11023,United Kingdom,Web Store,2025-01-26,2025-05-05,At Risk
+C10790,Australia,Mobile App,2025-07-31,2025-10-03,Loyal Customers
+C10245,Canada,Mobile App,2025-09-01,2025-10-10,Potential Loyalists
+C10160,United Kingdom,Web Store,2025-07-07,2025-09-29,Loyal Customers
+C10937,United Kingdom,Web Store,2025-06-19,2025-10-09,Loyal Customers
+C10900,Australia,Web Store,2025-04-09,2025-09-22,Loyal Customers
+C10277,United States,Mobile App,2025-05-17,2025-10-01,Loyal Customers
+C10516,Australia,Web Store,2025-05-30,2025-07-18,At Risk
+C10911,France,Mobile App,2025-07-01,2025-08-21,Loyal Customers
+C10512,United Kingdom,Web Store,2025-03-15,2025-04-19,At Risk
+C10770,United States,Web Store,2025-05-10,2025-05-22,At Risk
+C10068,Australia,Web Store,2025-04-17,2025-07-11,At Risk
+C10756,United Kingdom,Marketplace,2025-06-15,2025-09-02,Loyal Customers
+C11131,United States,Mobile App,2025-02-22,2025-09-08,Loyal Customers
+C10690,Netherlands,Marketplace,2025-06-12,2025-09-25,Loyal Customers
+C10536,Netherlands,Mobile App,2025-06-30,2025-08-19,Loyal Customers
+C10400,United Kingdom,Web Store,2025-04-15,2025-06-11,At Risk
+C10609,United Kingdom,Web Store,2025-06-29,2025-09-13,Loyal Customers
+C10693,France,Web Store,2025-03-24,2025-05-08,At Risk
+C10847,United Kingdom,Marketplace,2025-06-18,2025-07-13,At Risk
+C10943,United Kingdom,Mobile App,2024-11-25,2025-02-19,At Risk
+C10442,United Kingdom,Marketplace,2025-06-25,2025-07-14,At Risk
+C10758,Germany,Marketplace,2025-07-02,2025-09-29,Loyal Customers
+C11136,United States,Web Store,2024-11-21,2025-04-05,At Risk
+C10161,United Kingdom,Marketplace,2025-09-11,2025-10-12,Potential Loyalists
+C10636,United States,Marketplace,2025-10-08,2025-11-01,Potential Loyalists
+C10973,United States,Web Store,2025-06-19,2025-09-08,Loyal Customers
+C10919,Netherlands,Web Store,2025-08-30,2025-10-25,Loyal Customers
+C10415,United Kingdom,Web Store,2025-05-31,2025-10-11,Loyal Customers
+C11141,Netherlands,Mobile App,2025-09-02,2025-10-25,Loyal Customers
+C11001,United States,Web Store,2025-07-10,2025-08-30,Loyal Customers
+C10935,Germany,Web Store,2025-06-02,2025-09-01,Loyal Customers
+C10735,France,Web Store,2025-07-30,2025-08-29,Need Attention
+C10944,Germany,Web Store,2025-04-08,2025-06-15,At Risk
+C10342,United Kingdom,Marketplace,2025-07-23,2025-10-09,Loyal Customers
+C11057,United States,Web Store,2025-09-14,2025-09-29,Potential Loyalists
+C10061,France,Web Store,2025-06-19,2025-09-07,Loyal Customers
+C11146,Germany,Web Store,2025-05-03,2025-07-16,At Risk
+C10915,Netherlands,Mobile App,2025-01-03,2025-02-06,At Risk
+C10239,United Kingdom,Web Store,2024-12-23,2025-04-14,At Risk
+C10375,United Kingdom,Web Store,2025-06-12,2025-08-19,Loyal Customers
+C10069,United States,Marketplace,2025-05-16,2025-07-24,At Risk
+C10147,United Kingdom,Web Store,2025-07-31,2025-10-22,Loyal Customers
+C10111,United Kingdom,Mobile App,2025-07-24,2025-08-24,Need Attention
+C10527,United Kingdom,Mobile App,2025-07-23,2025-08-11,At Risk
+C10283,United States,Mobile App,2025-01-27,2025-04-26,At Risk
+C10885,Canada,Web Store,2025-01-07,2025-02-12,At Risk
+C10506,United Kingdom,Mobile App,2025-06-28,2025-08-25,Loyal Customers
+C10077,United Kingdom,Web Store,2025-06-01,2025-07-18,At Risk
+C10220,Australia,Web Store,2025-10-01,2025-11-03,Potential Loyalists
+C10334,Germany,Web Store,2025-08-11,2025-10-10,Loyal Customers
+C10952,United Kingdom,Web Store,2025-02-19,2025-04-03,At Risk
+C10734,United Kingdom,Mobile App,2025-07-02,2025-10-15,Loyal Customers
+C10189,United Kingdom,Mobile App,2025-05-26,2025-09-24,Loyal Customers
+C10730,United States,Web Store,2025-05-28,2025-07-03,At Risk
+C10152,United Kingdom,Web Store,2025-06-02,2025-09-17,Loyal Customers
+C10564,United States,Marketplace,2025-06-13,2025-09-02,Loyal Customers
+C10323,Germany,Mobile App,2024-11-25,2024-12-23,At Risk
+C10632,Australia,Marketplace,2025-06-08,2025-10-22,Loyal Customers
+C10445,Germany,Mobile App,2025-02-14,2025-03-28,At Risk
+C10479,United States,Web Store,2024-12-17,2025-02-04,At Risk
+C10777,Canada,Mobile App,2025-02-26,2025-04-29,At Risk
+C10051,United States,Marketplace,2025-06-07,2025-07-16,At Risk
+C10165,United Kingdom,Web Store,2024-12-06,2025-05-24,At Risk
+C10015,Germany,Web Store,2025-08-31,2025-10-26,Potential Loyalists
+C11078,France,Mobile App,2025-06-02,2025-08-20,Loyal Customers
+C10059,Canada,Web Store,2025-11-19,2025-11-19,Potential Loyalists
+C10443,United Kingdom,Marketplace,2025-10-29,2025-11-14,Potential Loyalists
+C10460,France,Marketplace,2025-06-02,2025-08-25,Loyal Customers
+C11021,United Kingdom,Web Store,2025-07-16,2025-08-31,Need Attention
+C10478,Germany,Web Store,2025-10-17,2025-11-12,Potential Loyalists
+C10483,Germany,Mobile App,2025-05-18,2025-06-28,At Risk
+C10416,United Kingdom,Mobile App,2025-06-23,2025-09-13,Loyal Customers
+C10680,United States,Mobile App,2025-04-28,2025-06-21,At Risk
+C10505,United Kingdom,Web Store,2025-03-26,2025-05-21,At Risk
+C10852,France,Web Store,2025-03-16,2025-07-05,At Risk
+C10094,United Kingdom,Web Store,2025-07-21,2025-09-10,Need Attention
+C11049,United States,Mobile App,2025-05-14,2025-07-17,At Risk
+C10071,United Kingdom,Web Store,2025-09-20,2025-10-20,Potential Loyalists
+C10898,United Kingdom,Marketplace,2025-05-18,2025-07-07,At Risk
+C10573,United Kingdom,Web Store,2025-01-06,2025-03-25,At Risk
+C10329,United Kingdom,Web Store,2025-09-13,2025-10-29,Potential Loyalists
+C10017,Australia,Mobile App,2025-09-03,2025-10-26,Potential Loyalists
+C11190,United Kingdom,Web Store,2025-06-28,2025-08-08,At Risk
+C10796,United Kingdom,Web Store,2025-07-08,2025-08-23,Loyal Customers
+C10990,United States,Mobile App,2025-07-06,2025-08-21,Need Attention
+C10119,France,Web Store,2025-07-18,2025-09-21,Loyal Customers
+C10491,United States,Web Store,2025-01-03,2025-01-20,At Risk
+C10618,United Kingdom,Web Store,2024-11-21,2025-02-21,At Risk
+C10714,Germany,Mobile App,2025-02-05,2025-03-22,At Risk
+C10437,France,Web Store,2025-07-15,2025-08-10,At Risk
+C10447,United States,Web Store,2025-05-07,2025-08-11,At Risk
+C10646,United States,Web Store,2025-06-30,2025-09-10,Loyal Customers
+C10904,United Kingdom,Web Store,2025-07-03,2025-08-18,Loyal Customers
+C10227,Netherlands,Web Store,2025-07-21,2025-08-07,At Risk
+C10407,Germany,Mobile App,2025-05-16,2025-08-17,Loyal Customers
+C10617,United Kingdom,Web Store,2025-10-08,2025-10-19,Potential Loyalists
+C10336,United States,Web Store,2025-10-19,2025-11-01,Potential Loyalists
+C10249,United Kingdom,Marketplace,2025-07-21,2025-09-26,Loyal Customers
+C11138,United Kingdom,Mobile App,2025-07-28,2025-09-13,Loyal Customers
+C10752,Germany,Mobile App,2025-05-20,2025-09-20,Loyal Customers
+C11075,United Kingdom,Web Store,2025-06-24,2025-08-22,Loyal Customers
+C10351,United States,Web Store,2025-03-09,2025-05-31,At Risk
+C10236,United Kingdom,Web Store,2025-07-15,2025-10-20,Loyal Customers
+C10102,United Kingdom,Marketplace,2025-04-19,2025-07-26,At Risk
+C10192,United States,Mobile App,2025-09-11,2025-10-09,Potential Loyalists
+C10578,Germany,Marketplace,2025-06-03,2025-07-27,At Risk
+C11017,United States,Mobile App,2025-06-21,2025-09-03,Loyal Customers
+C11042,United Kingdom,Marketplace,2025-05-16,2025-08-31,Loyal Customers
+C10454,Australia,Web Store,2025-06-12,2025-08-06,At Risk
+C10433,Germany,Web Store,2025-05-13,2025-06-24,At Risk
+C10681,United States,Mobile App,2025-05-13,2025-08-05,At Risk
+C10284,United States,Mobile App,2025-09-28,2025-10-14,Potential Loyalists
+C11035,Germany,Web Store,2025-02-14,2025-05-09,At Risk
+C10524,United States,Web Store,2025-07-28,2025-08-16,Need Attention
+C11168,United Kingdom,Marketplace,2025-09-14,2025-09-23,Need Attention
+C10792,United Kingdom,Mobile App,2025-09-29,2025-11-02,Potential Loyalists
+C10296,United States,Web Store,2025-03-09,2025-07-15,At Risk
+C10414,Netherlands,Web Store,2024-12-01,2025-01-05,At Risk
+C10855,United States,Mobile App,2025-04-29,2025-07-14,At Risk
+C10278,United Kingdom,Web Store,2025-02-18,2025-03-01,At Risk
+C10592,United Kingdom,Mobile App,2025-02-21,2025-03-05,At Risk
+C10235,United Kingdom,Web Store,2025-06-28,2025-09-18,Need Attention
+C10036,United Kingdom,Web Store,2025-06-12,2025-08-09,At Risk
+C10816,United Kingdom,Web Store,2025-01-18,2025-05-04,At Risk
+C10072,United States,Marketplace,2025-03-31,2025-04-23,At Risk
+C10490,United Kingdom,Mobile App,2025-06-15,2025-07-27,At Risk
+C10464,United Kingdom,Web Store,2024-11-21,2025-02-25,At Risk
+C10355,United States,Mobile App,2025-06-18,2025-07-25,At Risk
+C10499,France,Mobile App,2024-11-21,2024-12-05,At Risk
+C11051,Netherlands,Web Store,2025-07-23,2025-08-30,Loyal Customers
+C11072,United Kingdom,Mobile App,2025-06-13,2025-09-03,Loyal Customers
+C10786,United States,Web Store,2025-07-10,2025-09-11,Loyal Customers
+C11005,United Kingdom,Marketplace,2025-04-01,2025-04-25,At Risk
+C10624,France,Mobile App,2024-11-21,2024-12-21,At Risk
+C10343,United Kingdom,Mobile App,2025-03-20,2025-05-24,At Risk
+C10112,Canada,Web Store,2025-06-02,2025-07-14,At Risk
+C10062,Netherlands,Web Store,2025-05-09,2025-07-05,At Risk
+C10194,Australia,Web Store,2025-10-29,2025-11-19,Potential Loyalists
+C10920,United Kingdom,Mobile App,2025-01-02,2025-01-22,At Risk
+C10664,United States,Web Store,2025-04-30,2025-06-28,At Risk
+C10697,United Kingdom,Web Store,2024-12-18,2025-02-03,At Risk
+C10254,United Kingdom,Web Store,2025-05-26,2025-09-06,Loyal Customers
+C10118,United States,Web Store,2025-09-06,2025-10-26,Loyal Customers
+C10979,United Kingdom,Marketplace,2025-03-18,2025-04-26,At Risk
+C10887,France,Marketplace,2025-08-11,2025-09-25,Need Attention
+C10947,United Kingdom,Marketplace,2024-12-07,2025-02-17,At Risk
+C11056,Canada,Marketplace,2025-07-25,2025-08-21,Need Attention
+C10325,United Kingdom,Web Store,2025-01-16,2025-04-02,At Risk
+C10473,United States,Web Store,2025-05-02,2025-07-05,At Risk
+C10202,United Kingdom,Mobile App,2025-06-03,2025-08-31,Loyal Customers
+C10217,United Kingdom,Marketplace,2024-11-29,2025-01-06,At Risk
+C10390,Netherlands,Web Store,2025-04-23,2025-07-14,At Risk
+C11020,United Kingdom,Mobile App,2025-06-29,2025-07-26,At Risk
+C10430,Canada,Web Store,2025-06-22,2025-07-22,At Risk
+C10509,France,Web Store,2024-12-18,2025-03-15,At Risk
+C10580,Netherlands,Marketplace,2025-05-07,2025-06-24,At Risk
+C10179,United Kingdom,Web Store,2025-05-09,2025-07-18,At Risk
+C10854,United Kingdom,Web Store,2025-05-12,2025-06-19,At Risk
+C10528,France,Web Store,2025-01-24,2025-02-17,At Risk
+C10348,Canada,Web Store,2025-06-22,2025-09-17,Loyal Customers
+C10324,United Kingdom,Web Store,2025-06-10,2025-07-15,At Risk
+C10471,Australia,Marketplace,2025-06-25,2025-09-18,Loyal Customers
+C10224,United Kingdom,Mobile App,2025-05-18,2025-09-08,Loyal Customers
+C10588,United Kingdom,Marketplace,2025-06-09,2025-08-06,At Risk
+C11162,Germany,Mobile App,2025-04-08,2025-07-01,At Risk
+C10501,United Kingdom,Mobile App,2024-11-21,2024-12-03,At Risk
+C10553,United States,Web Store,2025-06-20,2025-09-10,Loyal Customers
+C11143,United States,Mobile App,2024-12-17,2025-01-22,Lost
+C10599,United States,Web Store,2025-08-17,2025-09-02,Need Attention
+C10591,United States,Marketplace,2025-05-24,2025-07-05,Hibernating
+C11197,Netherlands,Mobile App,2025-07-03,2025-08-29,Need Attention
+C10555,United Kingdom,Web Store,2024-11-21,2025-02-03,At Risk
+C10291,United Kingdom,Marketplace,2025-07-08,2025-09-10,Need Attention
+C10279,United Kingdom,Marketplace,2025-05-14,2025-09-01,Need Attention
+C10364,United Kingdom,Web Store,2025-08-22,2025-09-26,Need Attention
+C10879,United Kingdom,Web Store,2025-06-27,2025-09-19,Need Attention
+C10978,United Kingdom,Web Store,2024-12-19,2024-12-19,Lost
+C10835,Australia,Web Store,2025-06-19,2025-09-13,Need Attention
+C11014,United Kingdom,Mobile App,2025-07-11,2025-09-14,Need Attention
+C10892,United Kingdom,Mobile App,2025-06-08,2025-06-30,Hibernating
+C10701,United Kingdom,Web Store,2025-09-20,2025-10-20,Potential Loyalists
+C11132,Germany,Marketplace,2025-05-22,2025-06-30,Hibernating
+C10286,United Kingdom,Web Store,2025-04-16,2025-07-23,At Risk
+C10874,Germany,Mobile App,2025-02-07,2025-04-14,At Risk
+C11011,Germany,Web Store,2025-09-29,2025-11-09,Potential Loyalists
+C11196,United States,Marketplace,2025-09-27,2025-11-02,Potential Loyalists
+C10743,United Kingdom,Mobile App,2025-01-11,2025-02-22,At Risk
+C10581,United Kingdom,Web Store,2025-06-14,2025-08-02,At Risk
+C10216,United Kingdom,Mobile App,2025-07-27,2025-08-21,Need Attention
+C10862,United Kingdom,Web Store,2024-12-18,2025-04-06,At Risk
+C10767,Germany,Marketplace,2025-07-30,2025-08-19,Need Attention
+C10039,France,Mobile App,2025-05-16,2025-10-10,Potential Loyalists
+C10649,United Kingdom,Web Store,2025-07-12,2025-09-18,Need Attention
+C10547,United Kingdom,Web Store,2025-05-31,2025-07-04,Hibernating
+C10458,France,Web Store,2025-04-21,2025-07-23,At Risk
+C10151,United Kingdom,Web Store,2025-09-29,2025-11-04,Potential Loyalists
+C10717,United Kingdom,Web Store,2024-12-28,2025-02-10,At Risk
+C11182,United Kingdom,Marketplace,2025-07-04,2025-08-30,Need Attention
+C11032,United Kingdom,Web Store,2025-10-07,2025-11-03,Potential Loyalists
+C11059,United Kingdom,Mobile App,2025-05-21,2025-07-14,At Risk
+C11045,France,Mobile App,2025-06-13,2025-07-03,Hibernating
+C10131,United States,Mobile App,2025-10-15,2025-11-04,Potential Loyalists
+C10124,United States,Marketplace,2024-12-12,2025-01-03,Lost
+C11126,Canada,Web Store,2025-03-12,2025-04-08,Lost
+C10985,Germany,Web Store,2025-01-26,2025-05-28,At Risk
+C10339,Canada,Mobile App,2025-05-28,2025-08-13,Need Attention
+C10988,United States,Mobile App,2025-03-28,2025-05-27,At Risk
+C10806,Australia,Web Store,2025-09-24,2025-10-16,Potential Loyalists
+C10016,United Kingdom,Web Store,2025-08-31,2025-10-26,Potential Loyalists
+C10301,Canada,Web Store,2025-03-02,2025-04-05,Lost
+C11034,United Kingdom,Marketplace,2025-01-06,2025-02-17,At Risk
+C10013,United Kingdom,Web Store,2025-08-09,2025-10-26,Potential Loyalists
+C10942,United States,Web Store,2025-06-16,2025-08-09,At Risk
+C10974,Canada,Marketplace,2024-12-01,2024-12-01,Lost
+C11094,United States,Mobile App,2025-03-11,2025-07-14,At Risk
+C10851,France,Web Store,2025-06-07,2025-09-09,Need Attention
+C10221,Germany,Marketplace,2024-11-29,2024-12-25,Lost
+C10288,France,Mobile App,2025-06-23,2025-07-05,Hibernating
+C11129,United Kingdom,Marketplace,2025-10-05,2025-10-17,Potential Loyalists
+C10127,Canada,Web Store,2025-07-03,2025-07-23,Hibernating
+C10629,United Kingdom,Web Store,2025-03-27,2025-06-09,At Risk
+C10577,United Kingdom,Web Store,2025-06-22,2025-08-13,Need Attention
+C11137,Canada,Mobile App,2025-08-06,2025-09-13,Need Attention
+C10183,United Kingdom,Web Store,2025-07-04,2025-08-19,Need Attention
+C10651,United Kingdom,Marketplace,2025-07-29,2025-09-01,Need Attention
+C10294,United States,Mobile App,2025-09-19,2025-11-02,Potential Loyalists
+C10166,Germany,Web Store,2025-10-22,2025-11-11,Potential Loyalists
+C11170,United Kingdom,Marketplace,2025-08-14,2025-09-16,Need Attention
+C10195,France,Web Store,2025-05-20,2025-08-31,Need Attention
+C10132,United Kingdom,Web Store,2025-01-17,2025-02-12,Lost
+C10746,United States,Marketplace,2024-11-29,2024-12-07,Lost
+C10181,France,Mobile App,2025-10-01,2025-10-24,Potential Loyalists
+C10287,United States,Web Store,2025-08-01,2025-10-16,Potential Loyalists
+C10927,France,Web Store,2025-09-29,2025-10-20,Potential Loyalists
+C10411,United Kingdom,Web Store,2025-07-01,2025-07-08,Hibernating
+C10305,United Kingdom,Marketplace,2025-04-01,2025-04-09,Lost
+C10622,United States,Mobile App,2025-06-12,2025-08-14,Need Attention
+C10496,Australia,Web Store,2025-10-08,2025-10-30,Potential Loyalists
+C10660,United States,Marketplace,2025-10-26,2025-11-12,Potential Loyalists
+C10028,United Kingdom,Marketplace,2025-07-28,2025-09-28,Need Attention
+C10383,France,Mobile App,2025-10-08,2025-11-02,Potential Loyalists
+C10945,Germany,Marketplace,2025-08-26,2025-10-07,Potential Loyalists
+C10379,United Kingdom,Web Store,2025-09-13,2025-10-23,Potential Loyalists
+C11116,United States,Web Store,2025-04-25,2025-06-26,At Risk
+C10304,United Kingdom,Mobile App,2025-05-07,2025-05-14,Hibernating
+C11123,France,Mobile App,2025-09-01,2025-10-07,Potential Loyalists
+C10463,United Kingdom,Web Store,2025-01-03,2025-01-16,Lost
+C10282,United States,Web Store,2025-04-14,2025-06-12,At Risk
+C10121,United Kingdom,Mobile App,2025-03-27,2025-04-10,Lost
+C10034,United Kingdom,Mobile App,2025-09-18,2025-10-21,Potential Loyalists
+C10955,United Kingdom,Mobile App,2025-03-21,2025-04-08,Lost
+C10744,Canada,Web Store,2025-10-21,2025-10-21,Potential Loyalists
+C11164,United Kingdom,Mobile App,2025-01-25,2025-02-20,At Risk
+C10961,United States,Web Store,2025-06-06,2025-09-08,Need Attention
+C10176,United Kingdom,Web Store,2025-09-26,2025-11-01,Potential Loyalists
+C10038,United Kingdom,Web Store,2025-07-12,2025-09-20,Need Attention
+C10233,France,Marketplace,2025-07-14,2025-08-23,Need Attention
+C10688,Germany,Web Store,2025-06-25,2025-08-04,At Risk
+C10230,United Kingdom,Marketplace,2025-09-29,2025-10-21,Potential Loyalists
+C10238,United Kingdom,Web Store,2025-09-22,2025-10-16,Potential Loyalists
+C10248,Australia,Web Store,2025-05-06,2025-07-04,At Risk
+C10295,United Kingdom,Marketplace,2025-10-26,2025-10-26,Potential Loyalists
+C10067,United Kingdom,Web Store,2025-04-14,2025-06-29,Hibernating
+C10314,United Kingdom,Mobile App,2025-09-28,2025-10-19,Potential Loyalists
+C10726,Germany,Mobile App,2025-08-23,2025-09-16,Need Attention
+C10401,United States,Mobile App,2025-10-24,2025-11-03,Potential Loyalists
+C10403,United States,Web Store,2025-09-29,2025-10-27,Potential Loyalists
+C10164,Australia,Mobile App,2025-01-19,2025-01-19,Lost
+C10234,Canada,Web Store,2025-07-31,2025-10-13,Potential Loyalists
+C11066,United Kingdom,Mobile App,2025-03-10,2025-06-05,At Risk
+C10643,Germany,Mobile App,2025-08-10,2025-10-28,Potential Loyalists
+C10834,France,Marketplace,2025-05-13,2025-05-31,Hibernating
+C10845,United Kingdom,Web Store,2025-05-26,2025-08-22,Need Attention
+C11151,France,Marketplace,2025-04-23,2025-05-26,At Risk
+C10782,United States,Web Store,2025-06-29,2025-08-15,Need Attention
+C11090,France,Mobile App,2025-04-28,2025-07-11,At Risk
+C11040,United States,Web Store,2025-03-18,2025-06-12,At Risk
+C10138,United Kingdom,Mobile App,2025-06-04,2025-07-28,Hibernating
+C10861,Germany,Marketplace,2025-05-26,2025-06-27,Hibernating
+C10642,United Kingdom,Web Store,2025-08-02,2025-09-16,Need Attention
+C10817,United States,Web Store,2025-11-07,2025-11-07,Potential Loyalists
+C10044,Australia,Web Store,2025-10-11,2025-10-11,Potential Loyalists
+C11145,United Kingdom,Mobile App,2025-08-10,2025-10-14,Potential Loyalists
+C10715,United States,Marketplace,2025-03-10,2025-05-04,At Risk
+C10637,United States,Marketplace,2025-02-17,2025-03-28,At Risk
+C10631,Australia,Web Store,2025-09-17,2025-10-31,Potential Loyalists
+C10052,United Kingdom,Web Store,2025-09-26,2025-10-16,Potential Loyalists
+C10023,United Kingdom,Web Store,2025-05-04,2025-07-06,At Risk
+C10508,United States,Mobile App,2025-03-24,2025-05-21,At Risk
+C10170,United Kingdom,Mobile App,2025-01-11,2025-05-13,At Risk
+C10456,Germany,Mobile App,2025-04-07,2025-05-05,Lost
+C11108,Canada,Mobile App,2025-06-24,2025-09-18,Need Attention
+C10967,United Kingdom,Web Store,2025-09-25,2025-11-03,Potential Loyalists
+C10055,United States,Mobile App,2025-07-15,2025-09-29,Need Attention
+C10344,United Kingdom,Mobile App,2025-04-14,2025-05-15,Hibernating
+C10201,United States,Marketplace,2025-01-02,2025-02-13,Lost
+C10538,United Kingdom,Mobile App,2025-10-20,2025-10-28,Potential Loyalists
+C10526,Germany,Web Store,2025-07-16,2025-09-22,Need Attention
+C10794,Germany,Mobile App,2025-06-09,2025-07-21,At Risk
+C10497,Netherlands,Mobile App,2025-09-17,2025-10-07,Potential Loyalists
+C10808,United Kingdom,Web Store,2025-05-14,2025-08-18,Need Attention
+C10742,France,Web Store,2025-05-10,2025-07-11,At Risk
+C10461,United Kingdom,Mobile App,2025-06-23,2025-08-22,Need Attention
+C10321,Germany,Web Store,2024-12-30,2025-02-27,At Risk
+C10741,United Kingdom,Web Store,2025-09-25,2025-10-18,Potential Loyalists
+C10889,United Kingdom,Mobile App,2025-10-28,2025-11-12,Potential Loyalists
+C10020,Germany,Web Store,2025-07-28,2025-10-26,Potential Loyalists
+C10569,United Kingdom,Web Store,2025-01-20,2025-01-20,Lost
+C10517,United Kingdom,Mobile App,2025-10-13,2025-10-13,Potential Loyalists
+C10550,Germany,Web Store,2025-04-07,2025-05-08,At Risk
+C10932,United Kingdom,Web Store,2025-01-09,2025-02-02,Lost
+C10779,Netherlands,Mobile App,2025-06-11,2025-07-23,Hibernating
+C10372,Germany,Mobile App,2025-10-31,2025-11-09,Potential Loyalists
+C10276,United Kingdom,Web Store,2025-03-13,2025-03-13,Lost
+C10589,United States,Web Store,2024-11-21,2024-12-12,Lost
+C10797,United States,Web Store,2025-04-27,2025-07-16,At Risk
+C10126,Australia,Mobile App,2025-07-28,2025-09-13,Need Attention
+C10326,France,Web Store,2025-04-26,2025-06-17,At Risk
+C10366,United Kingdom,Mobile App,2025-07-29,2025-10-29,Potential Loyalists
+C10091,United Kingdom,Web Store,2025-04-02,2025-05-04,Lost
+C10485,United Kingdom,Mobile App,2025-06-04,2025-08-07,At Risk
+C10819,United Kingdom,Web Store,2025-06-01,2025-08-09,At Risk
+C10929,United Kingdom,Mobile App,2024-11-26,2025-02-04,At Risk
+C10271,United States,Web Store,2025-10-29,2025-11-08,Potential Loyalists
+C10065,United Kingdom,Web Store,2025-09-26,2025-10-14,Potential Loyalists
+C10938,United States,Web Store,2025-07-04,2025-08-05,Hibernating
+C11067,United Kingdom,Mobile App,2025-09-12,2025-10-24,Potential Loyalists
+C11043,United States,Mobile App,2025-09-25,2025-10-28,Potential Loyalists
+C10825,United Kingdom,Marketplace,2025-07-14,2025-08-02,Hibernating
+C10492,United Kingdom,Web Store,2025-07-22,2025-09-19,Need Attention
+C11152,Germany,Web Store,2024-12-21,2025-01-09,Lost
+C10980,United Kingdom,Web Store,2025-01-10,2025-01-10,Lost
+C10805,United States,Mobile App,2025-10-06,2025-11-13,Potential Loyalists
+C10331,United States,Mobile App,2025-07-02,2025-07-29,Hibernating
+C10258,France,Mobile App,2024-12-10,2025-03-03,At Risk
+C10610,United States,Web Store,2025-06-27,2025-07-27,Hibernating
+C10736,United States,Marketplace,2025-08-19,2025-09-23,Need Attention
+C10335,United States,Web Store,2025-08-16,2025-09-04,Need Attention
+C10656,Germany,Mobile App,2025-06-05,2025-07-22,Hibernating
+C10206,Netherlands,Web Store,2025-08-22,2025-09-25,Need Attention
+C10225,United States,Web Store,2025-05-29,2025-08-05,Hibernating
+C10901,Germany,Mobile App,2025-03-03,2025-03-03,Lost
+C10487,United Kingdom,Web Store,2025-10-24,2025-11-05,Potential Loyalists
+C10711,United States,Web Store,2025-08-28,2025-10-10,Potential Loyalists
+C10912,Australia,Web Store,2025-09-22,2025-10-30,Potential Loyalists
+C10327,Australia,Web Store,2025-10-14,2025-10-14,Potential Loyalists
+C10574,United States,Web Store,2025-07-10,2025-07-30,Hibernating
+C10576,United Kingdom,Mobile App,2025-01-22,2025-02-03,Lost
+C11124,France,Mobile App,2025-10-13,2025-10-23,Potential Loyalists
+C10269,Germany,Marketplace,2025-08-31,2025-09-23,Need Attention
+C10054,France,Web Store,2025-04-25,2025-05-09,Hibernating
+C10836,France,Mobile App,2025-04-15,2025-05-19,Hibernating
+C10940,United Kingdom,Mobile App,2025-10-05,2025-10-28,Potential Loyalists
+C10187,United Kingdom,Web Store,2025-10-18,2025-10-18,Potential Loyalists
+C10397,United Kingdom,Web Store,2025-05-10,2025-07-03,At Risk
+C10476,France,Marketplace,2025-07-10,2025-08-03,Hibernating
+C11028,Germany,Marketplace,2025-05-04,2025-05-04,Lost
+C10731,Germany,Web Store,2025-02-02,2025-02-02,Lost
+C10099,Canada,Web Store,2025-02-12,2025-03-25,Lost
+C10997,United States,Web Store,2025-10-03,2025-10-24,Potential Loyalists
+C10674,France,Web Store,2025-06-02,2025-08-08,At Risk
+C10060,United States,Marketplace,2024-12-24,2025-01-07,Lost
+C10833,United States,Web Store,2025-10-11,2025-10-20,Potential Loyalists
+C10933,United Kingdom,Mobile App,2025-10-25,2025-10-25,Potential Loyalists
+C11121,United Kingdom,Web Store,2025-09-09,2025-10-18,Potential Loyalists
+C11025,Canada,Marketplace,2024-12-25,2025-02-14,At Risk
+C11172,United Kingdom,Mobile App,2025-05-15,2025-06-28,Hibernating
+C11091,Canada,Web Store,2025-10-03,2025-10-25,Potential Loyalists
+C10184,United Kingdom,Web Store,2025-09-24,2025-10-22,Potential Loyalists
+C10934,Netherlands,Marketplace,2025-05-01,2025-05-01,Lost
+C10957,United States,Web Store,2025-02-14,2025-02-28,Lost
+C10082,United Kingdom,Mobile App,2025-10-25,2025-11-05,Potential Loyalists
+C10575,United States,Web Store,2024-12-29,2025-01-22,Lost
+C10042,Canada,Web Store,2025-07-01,2025-08-07,Hibernating
+C10436,United States,Marketplace,2025-07-12,2025-08-12,Hibernating
+C11013,Australia,Marketplace,2024-11-24,2024-12-02,Lost
+C10520,France,Web Store,2025-10-31,2025-10-31,Potential Loyalists
+C10203,United States,Web Store,2025-11-10,2025-11-18,Potential Loyalists
+C10315,United Kingdom,Mobile App,2025-11-13,2025-11-13,Potential Loyalists
+C10532,United States,Mobile App,2025-11-09,2025-11-09,Potential Loyalists
+C11073,United Kingdom,Mobile App,2025-11-16,2025-11-16,Potential Loyalists
+C10992,Germany,Marketplace,2025-08-09,2025-09-10,Need Attention
+C10232,United Kingdom,Mobile App,2025-11-14,2025-11-14,Potential Loyalists
+C10353,Australia,Marketplace,2025-11-06,2025-11-06,Potential Loyalists
+C10732,United States,Web Store,2025-03-02,2025-04-14,Lost
+C10440,United States,Web Store,2025-01-10,2025-02-22,Lost
+C10146,United Kingdom,Marketplace,2025-11-17,2025-11-17,Potential Loyalists
+C10535,United Kingdom,Mobile App,2025-10-17,2025-11-12,Potential Loyalists
+C10472,United States,Web Store,2025-02-24,2025-02-24,Lost
+C10558,United States,Web Store,2025-04-22,2025-05-17,Hibernating
+C10623,United Kingdom,Web Store,2024-11-29,2024-12-26,Lost
+C10316,Germany,Mobile App,2025-11-17,2025-11-17,Potential Loyalists
+C10231,France,Mobile App,2025-03-09,2025-03-09,Lost
+C10749,United Kingdom,Mobile App,2025-03-29,2025-03-29,Lost
+C10984,United Kingdom,Web Store,2025-01-04,2025-02-06,Lost
+C10136,United Kingdom,Web Store,2025-07-01,2025-07-28,Hibernating
+C11074,United Kingdom,Web Store,2025-03-06,2025-03-21,Lost
+C11063,Australia,Web Store,2024-12-11,2024-12-29,Lost
+C10917,United Kingdom,Web Store,2025-10-11,2025-11-17,Potential Loyalists
+C11200,United Kingdom,Web Store,2025-11-09,2025-11-16,Potential Loyalists
+C10884,United Kingdom,Web Store,2025-08-22,2025-09-11,Need Attention
+C10241,United Kingdom,Web Store,2025-03-20,2025-04-15,Lost
+C10035,United States,Mobile App,2025-03-05,2025-03-13,Lost
+C10159,United Kingdom,Web Store,2025-06-21,2025-07-30,Hibernating
+C10821,United Kingdom,Mobile App,2025-11-01,2025-11-01,Potential Loyalists
+C11187,United Kingdom,Web Store,2025-03-04,2025-03-04,Lost
+C10153,France,Marketplace,2025-10-06,2025-10-06,Potential Loyalists
+C10041,United Kingdom,Marketplace,2025-02-14,2025-03-18,Lost
+C10484,United Kingdom,Marketplace,2025-10-23,2025-10-23,Potential Loyalists
+C10142,France,Web Store,2025-01-02,2025-02-02,Lost
+C10340,Netherlands,Mobile App,2025-03-06,2025-03-06,Lost
+C10289,United States,Web Store,2025-08-12,2025-09-27,Need Attention
+C10784,France,Web Store,2024-11-21,2024-12-09,Lost
+C10019,United States,Web Store,2025-08-28,2025-10-26,Potential Loyalists
+C11111,United States,Mobile App,2025-11-15,2025-11-15,Potential Loyalists
+C11039,United Kingdom,Marketplace,2025-04-15,2025-04-23,Lost
+C11157,Germany,Web Store,2025-11-14,2025-11-14,Potential Loyalists
+C10338,Germany,Marketplace,2025-11-06,2025-11-17,Potential Loyalists
+C10614,United States,Mobile App,2025-02-12,2025-03-26,At Risk
+C10349,Germany,Mobile App,2025-06-01,2025-06-01,Hibernating
+C10539,United States,Web Store,2025-01-01,2025-01-25,Lost
+C11015,United Kingdom,Mobile App,2024-12-16,2025-01-29,Lost
+C10837,United Kingdom,Mobile App,2025-09-17,2025-10-13,Potential Loyalists
+C10585,United Kingdom,Mobile App,2025-11-13,2025-11-13,Potential Loyalists
+C10584,United States,Mobile App,2025-07-21,2025-08-16,Need Attention
+C10190,United Kingdom,Web Store,2025-10-06,2025-10-06,Potential Loyalists
+C10773,United States,Mobile App,2025-11-08,2025-11-08,Potential Loyalists
+C10439,United Kingdom,Web Store,2025-10-19,2025-11-02,Potential Loyalists
+C10541,United Kingdom,Web Store,2025-07-12,2025-07-27,Hibernating
+C10154,United States,Web Store,2025-11-16,2025-11-16,Potential Loyalists
+C11070,Australia,Web Store,2025-07-23,2025-10-01,Potential Loyalists
+C10114,Germany,Marketplace,2025-10-10,2025-10-10,Potential Loyalists
+C10086,France,Marketplace,2025-06-17,2025-07-22,Hibernating
+C10431,United Kingdom,Web Store,2025-01-13,2025-02-20,Lost
+C10673,Canada,Web Store,2025-08-29,2025-10-08,Potential Loyalists
+C10306,United Kingdom,Mobile App,2025-06-10,2025-07-13,At Risk
+C10921,United Kingdom,Web Store,2025-08-25,2025-09-10,Need Attention
+C10747,France,Mobile App,2025-03-06,2025-04-18,Lost
+C10772,United Kingdom,Mobile App,2025-05-13,2025-05-13,Hibernating
+C10467,Netherlands,Web Store,2025-11-15,2025-11-15,Potential Loyalists
+C10846,United Kingdom,Mobile App,2024-12-09,2024-12-30,Lost
+C10162,France,Web Store,2025-11-12,2025-11-12,Potential Loyalists
+C10996,France,Web Store,2025-10-16,2025-10-16,Potential Loyalists
+C10561,Australia,Web Store,2024-11-30,2024-12-21,Lost
+C10156,United Kingdom,Marketplace,2025-10-22,2025-10-22,Potential Loyalists
+C10718,Germany,Web Store,2025-10-13,2025-10-13,Potential Loyalists
+C10371,United States,Marketplace,2025-10-22,2025-11-07,Potential Loyalists
+C10429,United Kingdom,Web Store,2025-10-16,2025-10-23,Potential Loyalists
+C10966,United Kingdom,Mobile App,2024-12-22,2024-12-30,Lost
+C11130,United States,Web Store,2025-04-09,2025-05-19,Hibernating
+C11008,United Kingdom,Mobile App,2025-09-16,2025-10-21,Potential Loyalists
+C10548,United Kingdom,Web Store,2025-10-21,2025-10-21,Potential Loyalists
+C11084,Australia,Mobile App,2025-09-15,2025-10-13,Potential Loyalists
+C11047,Germany,Web Store,2024-12-20,2024-12-20,Lost
+C10169,United Kingdom,Web Store,2025-09-04,2025-10-12,Potential Loyalists
+C10093,United Kingdom,Web Store,2024-12-05,2025-02-28,Lost
+C10452,Germany,Mobile App,2025-07-22,2025-08-08,Hibernating
+C10669,France,Marketplace,2025-03-18,2025-03-18,Lost
+C11188,United Kingdom,Mobile App,2025-04-21,2025-04-21,Lost
+C11082,United States,Marketplace,2025-01-07,2025-01-07,Lost
+C10076,Australia,Web Store,2025-08-11,2025-08-30,Need Attention
+C10504,United Kingdom,Web Store,2025-09-12,2025-10-19,Potential Loyalists
+C10021,Germany,Web Store,2025-10-09,2025-10-09,Potential Loyalists
+C10633,United States,Marketplace,2025-11-02,2025-11-02,Potential Loyalists
+C11012,Australia,Mobile App,2025-02-26,2025-02-26,Lost
+C11185,Australia,Marketplace,2024-12-01,2024-12-28,Lost
+C11024,Germany,Web Store,2025-10-10,2025-10-23,Potential Loyalists
+C10946,United Kingdom,Marketplace,2025-01-27,2025-01-27,Lost
+C10719,Netherlands,Mobile App,2024-12-26,2024-12-26,Lost
+C11026,United Kingdom,Mobile App,2025-11-04,2025-11-04,Potential Loyalists
+C10868,United Kingdom,Web Store,2025-07-24,2025-08-27,Need Attention
+C10757,United Kingdom,Mobile App,2025-10-28,2025-10-28,Potential Loyalists
+C10882,United Kingdom,Mobile App,2025-01-19,2025-03-07,Lost
+C10863,United Kingdom,Web Store,2025-11-03,2025-11-03,Potential Loyalists
+C10219,Netherlands,Web Store,2025-09-30,2025-11-06,Potential Loyalists
+C10881,United Kingdom,Web Store,2024-12-15,2024-12-15,Lost
+C10466,Canada,Web Store,2025-06-17,2025-08-02,At Risk
+C11128,Canada,Web Store,2024-11-21,2024-12-13,Lost
+C10300,Germany,Web Store,2025-03-14,2025-03-14,Lost
+C10523,United States,Mobile App,2025-11-13,2025-11-13,Potential Loyalists
+C10867,United Kingdom,Web Store,2025-03-25,2025-05-05,Lost
+C10402,Germany,Mobile App,2025-11-18,2025-11-18,Potential Loyalists
+C10247,United States,Web Store,2025-10-24,2025-10-24,Potential Loyalists
+C10662,France,Web Store,2025-10-08,2025-10-08,Potential Loyalists
+C10056,United Kingdom,Marketplace,2025-08-29,2025-10-13,Potential Loyalists
+C10621,United Kingdom,Mobile App,2025-07-27,2025-08-13,Need Attention
+C11181,Australia,Web Store,2025-11-18,2025-11-18,Potential Loyalists
+C10778,Canada,Web Store,2025-06-15,2025-07-06,Hibernating
+C10720,United Kingdom,Web Store,2025-02-14,2025-02-14,Lost
+C10683,France,Mobile App,2025-11-13,2025-11-13,Potential Loyalists
+C10774,France,Web Store,2025-02-21,2025-02-21,Lost
+C11195,Germany,Web Store,2025-03-02,2025-03-02,Lost
+C11076,United Kingdom,Marketplace,2025-04-07,2025-04-07,Lost
+C10186,Germany,Mobile App,2025-05-16,2025-05-16,Hibernating
+C10702,France,Mobile App,2025-01-02,2025-03-23,At Risk
+C11029,United Kingdom,Marketplace,2025-11-13,2025-11-13,Potential Loyalists
+C11050,United Kingdom,Web Store,2025-03-26,2025-06-13,At Risk
+C10635,United States,Web Store,2025-01-16,2025-02-22,Lost
+C10763,Germany,Web Store,2025-10-23,2025-10-23,Potential Loyalists
+C10168,United States,Mobile App,2025-11-14,2025-11-14,Potential Loyalists
+C10708,France,Mobile App,2024-12-28,2024-12-28,Lost
+C10685,Canada,Mobile App,2025-07-07,2025-08-13,Need Attention
+C10141,United States,Mobile App,2025-11-10,2025-11-10,Potential Loyalists
+C10703,United Kingdom,Web Store,2025-10-30,2025-10-30,Potential Loyalists
+C10951,United Kingdom,Marketplace,2025-04-19,2025-04-19,Lost
+C10140,United States,Web Store,2025-06-13,2025-07-11,Hibernating
+C10413,France,Mobile App,2025-11-11,2025-11-11,Potential Loyalists
+C10954,United Kingdom,Web Store,2025-11-19,2025-11-19,Potential Loyalists
+C11081,United States,Web Store,2025-02-23,2025-03-09,Lost
+C10363,United Kingdom,Web Store,2025-08-09,2025-09-14,Need Attention
+C10199,United Kingdom,Web Store,2025-10-04,2025-10-23,Potential Loyalists
+C10122,United Kingdom,Web Store,2025-11-06,2025-11-06,Potential Loyalists
+C10148,Germany,Web Store,2025-03-02,2025-03-23,Lost
+C10542,United Kingdom,Web Store,2025-10-16,2025-10-16,Potential Loyalists
+C10145,Australia,Web Store,2025-06-09,2025-07-21,Hibernating
+C10469,United Kingdom,Mobile App,2025-10-05,2025-11-18,Potential Loyalists
+C11106,Australia,Marketplace,2025-10-27,2025-11-14,Potential Loyalists
+C10793,Germany,Mobile App,2025-03-27,2025-03-27,Lost
+C10396,France,Web Store,2025-11-03,2025-11-03,Potential Loyalists
+C10149,Germany,Mobile App,2025-01-31,2025-03-06,Lost
+C10611,France,Web Store,2025-05-31,2025-05-31,Hibernating
+C10976,United States,Web Store,2025-09-16,2025-10-10,Potential Loyalists
+C10872,United States,Web Store,2025-05-24,2025-06-29,Hibernating
+C10615,France,Web Store,2025-04-21,2025-04-21,Lost
+C10832,France,Marketplace,2025-05-21,2025-05-21,Hibernating
+C10557,Germany,Marketplace,2025-10-26,2025-10-26,Potential Loyalists
+C10191,France,Mobile App,2025-06-25,2025-07-11,Hibernating
+C10811,Germany,Marketplace,2024-12-14,2024-12-14,Lost
+C10399,United Kingdom,Marketplace,2025-11-03,2025-11-10,Potential Loyalists
+C10155,United Kingdom,Web Store,2025-05-04,2025-07-14,Hibernating
+C10859,France,Marketplace,2025-05-16,2025-05-16,Hibernating
+C10593,United Kingdom,Web Store,2025-11-18,2025-11-18,Potential Loyalists
+C10275,United States,Web Store,2025-10-10,2025-10-10,Potential Loyalists
+C10853,United Kingdom,Marketplace,2025-02-02,2025-02-02,Lost
+C10776,United Kingdom,Mobile App,2025-04-25,2025-05-04,Lost
+C10144,Australia,Web Store,2025-11-05,2025-11-05,Potential Loyalists
+C10762,United Kingdom,Marketplace,2025-05-14,2025-06-23,Hibernating
+C10345,Canada,Marketplace,2025-11-16,2025-11-16,Potential Loyalists
+C10667,United Kingdom,Marketplace,2025-10-08,2025-11-12,Potential Loyalists
+C10387,Germany,Web Store,2024-12-14,2024-12-14,Lost
+C11110,United States,Web Store,2025-10-24,2025-11-02,Potential Loyalists
+C10084,United Kingdom,Mobile App,2025-04-29,2025-04-29,Lost
+C10423,United Kingdom,Web Store,2025-04-29,2025-04-29,Lost
+C10359,Australia,Mobile App,2025-10-25,2025-10-25,Potential Loyalists
+C10500,United Kingdom,Web Store,2025-11-18,2025-11-18,Potential Loyalists
+C10205,United Kingdom,Web Store,2024-12-21,2024-12-21,Lost
+C10053,United States,Mobile App,2025-11-03,2025-11-03,Potential Loyalists
+C10495,United Kingdom,Web Store,2025-10-29,2025-10-29,Potential Loyalists
+C10607,United Kingdom,Mobile App,2025-10-11,2025-10-11,Potential Loyalists
+C10968,United Kingdom,Marketplace,2025-11-05,2025-11-05,Potential Loyalists
+C10043,United Kingdom,Web Store,2025-10-20,2025-10-20,Potential Loyalists
+C11058,Germany,Web Store,2025-04-06,2025-04-06,Lost
+C10663,United Kingdom,Mobile App,2025-05-30,2025-05-30,Hibernating
+C10337,Germany,Web Store,2025-09-18,2025-09-29,Need Attention
+C10626,United States,Marketplace,2025-10-24,2025-10-24,Potential Loyalists
+C10196,United Kingdom,Marketplace,2025-04-09,2025-04-09,Lost
+C10318,Germany,Marketplace,2025-10-21,2025-10-21,Potential Loyalists
+C10446,France,Mobile App,2025-03-11,2025-03-11,Lost
+C11179,United Kingdom,Web Store,2025-02-25,2025-03-20,Lost
+C10389,United Kingdom,Web Store,2025-02-28,2025-02-28,Lost
+C10222,United States,Web Store,2025-02-27,2025-02-27,Lost
+C10261,United Kingdom,Mobile App,2025-04-23,2025-04-23,Lost
+C10596,United States,Marketplace,2025-10-21,2025-10-21,Potential Loyalists
+C11018,United Kingdom,Mobile App,2025-01-03,2025-01-03,Lost
+C10177,France,Marketplace,2025-10-18,2025-11-04,Potential Loyalists
+C11156,United Kingdom,Mobile App,2025-08-21,2025-08-28,Need Attention
+C10462,United Kingdom,Mobile App,2025-11-02,2025-11-02,Potential Loyalists
+C10893,United Kingdom,Mobile App,2025-10-11,2025-10-11,Potential Loyalists
+C10886,United Kingdom,Web Store,2025-08-24,2025-09-15,Need Attention
+C10568,United States,Mobile App,2025-04-09,2025-04-09,Lost
+C10079,Germany,Mobile App,2024-12-23,2024-12-23,Lost
+C10822,France,Mobile App,2025-05-08,2025-05-08,Hibernating
+C11167,United Kingdom,Mobile App,2025-06-11,2025-07-13,Hibernating
+C10653,United Kingdom,Marketplace,2025-03-21,2025-03-21,Lost
+C10049,Germany,Web Store,2025-03-18,2025-03-18,Lost
+C10923,United States,Mobile App,2025-02-20,2025-02-20,Lost
+C10457,Netherlands,Mobile App,2025-10-27,2025-10-27,Potential Loyalists
+C10909,United Kingdom,Web Store,2025-05-02,2025-05-02,Lost
+C11139,United Kingdom,Mobile App,2025-11-07,2025-11-07,Potential Loyalists
+C11079,United States,Mobile App,2024-12-12,2024-12-12,Lost
+C11134,United Kingdom,Mobile App,2024-12-30,2025-01-27,Lost
+C10519,United Kingdom,Marketplace,2025-03-21,2025-04-04,Lost
+C10775,Germany,Mobile App,2025-11-12,2025-11-12,Potential Loyalists
+C10534,United Kingdom,Web Store,2025-11-19,2025-11-19,Potential Loyalists
+C10514,United States,Web Store,2024-12-01,2024-12-01,Lost
+C10143,United Kingdom,Mobile App,2024-12-26,2024-12-26,Lost
+C10998,United Kingdom,Mobile App,2025-10-12,2025-10-12,Potential Loyalists
+C10090,Canada,Mobile App,2025-11-11,2025-11-11,Potential Loyalists
+C10754,United States,Web Store,2025-09-24,2025-10-08,Potential Loyalists
+C10410,United Kingdom,Web Store,2024-12-01,2024-12-01,Lost
+C10212,United Kingdom,Web Store,2025-05-23,2025-05-23,Hibernating
+C10218,Germany,Mobile App,2025-03-28,2025-03-28,Lost
+C10116,Australia,Web Store,2025-10-13,2025-10-13,Potential Loyalists
+C10989,United States,Mobile App,2025-03-27,2025-03-27,Lost
+C10207,United States,Web Store,2025-06-02,2025-06-02,Hibernating
+C10330,Australia,Mobile App,2024-11-21,2024-12-26,Lost
+C10178,United Kingdom,Mobile App,2025-03-14,2025-03-14,Lost
+C10101,United States,Web Store,2025-10-11,2025-10-11,Potential Loyalists
+C11036,United Kingdom,Web Store,2025-11-06,2025-11-06,Potential Loyalists
+C10264,Germany,Mobile App,2025-06-08,2025-07-19,Hibernating
+C10546,United States,Marketplace,2025-01-24,2025-01-24,Lost
+C10556,Germany,Marketplace,2025-04-29,2025-04-29,Lost
+C11052,United Kingdom,Web Store,2025-10-31,2025-10-31,Potential Loyalists
+C10878,Australia,Marketplace,2025-05-05,2025-05-05,Lost
+C10608,United Kingdom,Marketplace,2025-04-21,2025-06-03,Hibernating
+C10602,United States,Mobile App,2024-12-05,2024-12-05,Lost
+C10780,United States,Mobile App,2025-10-28,2025-10-28,Potential Loyalists
+C10125,United Kingdom,Mobile App,2025-04-01,2025-04-01,Lost
+C10313,Germany,Web Store,2024-12-19,2024-12-19,Lost
+C10971,United Kingdom,Mobile App,2025-11-19,2025-11-19,Potential Loyalists
+C11166,Germany,Mobile App,2025-11-04,2025-11-04,Potential Loyalists
+C10785,United Kingdom,Web Store,2025-02-20,2025-02-20,Lost
+C10001,France,Web Store,2025-11-08,2025-11-08,Potential Loyalists
+C10002,United Kingdom,Marketplace,2025-11-08,2025-11-08,Potential Loyalists
+C10003,United Kingdom,Marketplace,2025-11-08,2025-11-08,Potential Loyalists
+C10004,France,Web Store,2025-11-08,2025-11-08,Potential Loyalists
+C10005,United Kingdom,Mobile App,2025-11-08,2025-11-08,Potential Loyalists
+C10006,United Kingdom,Marketplace,2025-11-08,2025-11-08,Potential Loyalists
+C10007,United Kingdom,Web Store,2025-08-22,2025-08-22,Need Attention
+C10008,Germany,Mobile App,2025-08-22,2025-08-22,Need Attention
+C10009,United Kingdom,Web Store,2025-08-22,2025-08-22,Need Attention
+C10010,United States,Web Store,2025-08-22,2025-08-22,Need Attention
+C10011,France,Web Store,2025-08-22,2025-08-22,Need Attention
+C10012,France,Web Store,2025-08-22,2025-08-22,Need Attention
+C10367,United States,Mobile App,2025-05-22,2025-06-26,Hibernating
+C10640,United States,Web Store,2025-10-24,2025-10-24,Potential Loyalists
+C10303,United States,Web Store,2025-10-24,2025-10-24,Potential Loyalists
+C10404,United Kingdom,Mobile App,2025-02-22,2025-02-22,Lost
+C10679,France,Mobile App,2024-12-06,2024-12-06,Lost
+C10634,United Kingdom,Mobile App,2025-10-23,2025-10-23,Potential Loyalists
+C10750,United States,Web Store,2025-11-18,2025-11-18,Potential Loyalists
+C11140,United States,Marketplace,2025-10-28,2025-10-28,Potential Loyalists
+C10844,United Kingdom,Web Store,2025-05-14,2025-05-14,Hibernating
+C10648,United Kingdom,Web Store,2025-10-17,2025-10-17,Potential Loyalists
+C10950,Netherlands,Marketplace,2025-10-21,2025-10-21,Potential Loyalists
+C11053,United Kingdom,Web Store,2025-10-30,2025-10-30,Potential Loyalists
+C10975,United Kingdom,Mobile App,2025-05-05,2025-05-05,Hibernating
+C11046,United Kingdom,Web Store,2025-10-22,2025-10-22,Potential Loyalists
+C10850,United Kingdom,Web Store,2025-11-09,2025-11-09,Potential Loyalists
+C10993,United Kingdom,Mobile App,2025-11-12,2025-11-12,Potential Loyalists
+C10661,Canada,Marketplace,2025-06-03,2025-06-03,Hibernating
+C10175,United Kingdom,Web Store,2025-01-21,2025-01-21,Lost
+C10332,Australia,Web Store,2025-10-07,2025-10-07,Potential Loyalists
+C10647,United Kingdom,Mobile App,2025-04-07,2025-04-07,Lost
+C10771,United States,Web Store,2025-04-19,2025-04-19,Lost
+C10092,United States,Mobile App,2025-02-09,2025-02-09,Lost
+C10916,United Kingdom,Web Store,2025-02-07,2025-02-07,Lost

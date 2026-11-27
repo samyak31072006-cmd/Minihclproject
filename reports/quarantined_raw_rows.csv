@@ -1,0 +1,420 @@
+InvoiceNo,StockCode,Description,Category,Quantity,InvoiceDate,UnitPrice,CustomerID,Country,Channel,QuarantineReason
+INV500381,SKU503,Cold Brew Concentrate Bottle,Gourmet,1,2025-09-15 06:21:00,18.56,C10098,France,Web Store,Exact duplicate row
+INV500369,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,4,2025-10-06 06:04:00,14.63,C10097,United Kingdom,Web Store,Exact duplicate row
+INV500298,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2025-08-28 14:56:00,25.43,C10081,United Kingdom,Web Store,Exact duplicate row
+INV500179,SKU304,Canvas Everyday Tote Bag,Accessories,5,2025-08-15 11:58:00,20.9,C10055,United States,Mobile App,Exact duplicate row
+INV500290,SKU303,Polarized Classic Sunglasses,Accessories,1,2025-07-08 11:22:00,40.36,C10080,United Kingdom,Mobile App,Exact duplicate row
+INV500573,SKU503,Cold Brew Concentrate Bottle,Gourmet,4,2025-07-28 17:24:00,20.09,C10138,United Kingdom,Mobile App,Exact duplicate row
+INV500523,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-01-27 07:29:00,15.95,C10129,United States,Mobile App,Exact duplicate row
+INV500165,SKU502,Artisan Dark Chocolate Box,Gourmet,5,2025-05-17 08:49:00,25.2,C10050,Germany,Mobile App,Exact duplicate row
+INV500601,SKU501,Organic Matcha Gift Tin,Gourmet,5,2025-05-06 14:03:00,30.98,C10150,United States,Mobile App,Exact duplicate row
+INV500454,SKU303,Polarized Classic Sunglasses,Accessories,5,2025-07-14 10:24:00,37.76,C10112,Canada,Web Store,Exact duplicate row
+INV500727,SKU303,Polarized Classic Sunglasses,Accessories,4,2025-07-09 15:41:00,37.68,C10189,United Kingdom,Mobile App,Exact duplicate row
+INV500729,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,3,2025-09-24 15:41:00,49.47,C10189,United Kingdom,Mobile App,Exact duplicate row
+INV500018,SKU101,Wireless Noise-Cancelling Headphones,Electronics,5,2025-10-26 08:42:00,77.33,C10014,United States,Mobile App,Exact duplicate row
+INV500224,SKU403,Desk Pad Vegan Leather,Stationery,3,2025-07-17 13:34:00,28.02,C10064,Australia,Web Store,Exact duplicate row
+INV500463,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,3,2025-08-24 06:56:00,41.8,C10113,Germany,Web Store,Exact duplicate row
+INV500194,SKU502,Artisan Dark Chocolate Box,Gourmet,4,2025-08-20 08:09:00,26.85,C10058,United Kingdom,Web Store,Exact duplicate row
+INV500289,SKU204,Smart LED Desk Lamp,Home & Kitchen,4,2025-06-10 11:22:00,53.55,C10080,United Kingdom,Mobile App,Exact duplicate row
+INV500156,SKU204,Smart LED Desk Lamp,Home & Kitchen,4,2024-11-21 18:00:00,56.22,C10050,Germany,Mobile App,Exact duplicate row
+INV500699,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-06-02 12:26:00,67.3,C10180,United Kingdom,Web Store,Exact duplicate row
+INV500293,SKU301,Merino Wool Crewneck Sweater,Apparel,5,2025-10-18 11:22:00,70.39,C10080,United Kingdom,Mobile App,Exact duplicate row
+INV500361,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-07-08 11:24:00,80.31,C10096,United Kingdom,Web Store,Exact duplicate row
+INV500790,SKU501,Organic Matcha Gift Tin,Gourmet,4,2025-08-03 09:52:00,30.42,C10208,United Kingdom,Mobile App,Exact duplicate row
+INV500656,SKU304,Canvas Everyday Tote Bag,Accessories,1,2025-06-15 15:51:00,21.99,C10167,United Kingdom,Web Store,Exact duplicate row
+INV500309,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-08-28 17:55:00,77.48,C10085,United Kingdom,Marketplace,Exact duplicate row
+INV500641,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-01-22 08:28:00,86.06,C10165,United Kingdom,Web Store,Exact duplicate row
+INV500563,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,2,2025-08-30 15:00:00,51.1,C10135,United States,Web Store,Exact duplicate row
+INV500424,SKU403,Desk Pad Vegan Leather,Stationery,4,2025-02-13 11:15:00,27.76,C10106,United Kingdom,Web Store,Exact duplicate row
+INV500022,SKU104,Mechanical Keyboard Compact,Electronics,2,2025-08-31 09:34:00,86.12,C10016,United Kingdom,Web Store,Exact duplicate row
+INV500678,SKU503,Cold Brew Concentrate Bottle,Gourmet,5,2025-07-14 09:32:00,19.77,C10173,Netherlands,Marketplace,Exact duplicate row
+INV500334,SKU303,Polarized Classic Sunglasses,Accessories,3,2025-08-09 14:37:00,37.41,C10089,United Kingdom,Mobile App,Exact duplicate row
+INV500646,SKU101,Wireless Noise-Cancelling Headphones,Electronics,3,2025-11-11 12:15:00,79.74,C10166,Germany,Web Store,Exact duplicate row
+INV500060,SKU502,Artisan Dark Chocolate Box,Gourmet,1,2025-05-14 11:42:00,27.13,C10027,Canada,Mobile App,Exact duplicate row
+INV500706,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,3,2025-10-24 12:34:00,25.12,C10181,France,Mobile App,Exact duplicate row
+INV500822,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-07-19 14:18:00,22.31,C10214,United States,Web Store,Exact duplicate row
+INV500250,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,4,2025-09-20 11:30:00,30.2,C10071,United Kingdom,Web Store,Exact duplicate row
+INV500733,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,3,2025-09-11 13:10:00,25.22,C10192,United States,Mobile App,Exact duplicate row
+INV500029,SKU302,Waterproof Commuter Backpack,Accessories,4,2025-10-07 14:27:00,71.58,C10018,Canada,Web Store,Exact duplicate row
+INV500101,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,1,2025-04-09 15:01:00,28.22,C10037,United Kingdom,Web Store,Exact duplicate row
+INV500285,SKU302,Waterproof Commuter Backpack,Accessories,4,2025-03-02 11:22:00,72.6,C10080,United Kingdom,Mobile App,Exact duplicate row
+INV500743,SKU403,Desk Pad Vegan Leather,Stationery,5,2025-10-29 08:10:00,28.16,C10194,Australia,Web Store,Exact duplicate row
+INV500819,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,3,2025-08-02 07:17:00,25.07,C10213,United Kingdom,Marketplace,Exact duplicate row
+INV500559,SKU304,Canvas Everyday Tote Bag,Accessories,1,2025-06-02 15:00:00,21.45,C10135,United States,Web Store,Exact duplicate row
+INV500385,SKU104,Mechanical Keyboard Compact,Electronics,3,2024-11-21 18:00:00,86.62,C10100,Canada,Mobile App,Exact duplicate row
+INV500429,SKU503,Cold Brew Concentrate Bottle,Gourmet,3,2025-08-14 16:42:00,18.7,C10107,United States,Web Store,Exact duplicate row
+INV500686,SKU401,Hardcover Dot-Grid Journal,Stationery,4,2025-10-20 17:00:00,15.86,C10174,Germany,Web Store,Exact duplicate row
+INV500218,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-02-22 13:34:00,52.31,C10064,Australia,Web Store,Exact duplicate row
+INV500651,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-01-22 15:51:00,21.98,C10167,United Kingdom,Web Store,Exact duplicate row
+INV500543,SKU503,Cold Brew Concentrate Bottle,Gourmet,1,2024-11-21 18:00:00,18.83,C10133,United Kingdom,Web Store,Exact duplicate row
+INV500083,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-01-08 17:34:00,71.33,C10031,United Kingdom,Web Store,Exact duplicate row
+INV500271,SKU101,Wireless Noise-Cancelling Headphones,Electronics,4,2025-06-14 09:53:00,82.14,C10075,United States,Mobile App,Exact duplicate row
+INV500107,SKU102,USB-C Fast Charging Hub,Electronics,4,2025-09-18 15:01:00,33.41,C10037,United Kingdom,Marketplace,Exact duplicate row
+INV500719,SKU503,Cold Brew Concentrate Bottle,Gourmet,5,2025-09-10 07:53:00,20.11,C10185,United States,Mobile App,Exact duplicate row
+INV500721,SKU303,Polarized Classic Sunglasses,Accessories,4,2025-10-18 13:43:00,40.12,C10187,United Kingdom,Web Store,Exact duplicate row
+INV500408,SKU101,Wireless Noise-Cancelling Headphones,Electronics,2,2025-07-24 11:07:00,79.97,C10103,Germany,Mobile App,Exact duplicate row
+INV500461,SKU102,USB-C Fast Charging Hub,Electronics,4,2025-07-09 06:56:00,33.92,C10113,Germany,Web Store,Exact duplicate row
+INV500491,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-09-21 15:58:00,42.69,C10119,France,Web Store,Exact duplicate row
+INV500367,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,4,2025-08-18 06:04:00,40.37,C10097,United Kingdom,Web Store,Exact duplicate row
+INV500237,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,5,2025-05-13 12:40:00,40.71,C10067,United Kingdom,Web Store,Exact duplicate row
+INV500411,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-09-24 11:07:00,21.88,C10103,Germany,Mobile App,Exact duplicate row
+INV500465,SKU204,Smart LED Desk Lamp,Home & Kitchen,4,2025-11-01 06:56:00,54.23,C10113,Germany,Web Store,Exact duplicate row
+INV500168,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-09-18 08:49:00,68.35,C10050,Germany,Mobile App,Exact duplicate row
+INV500189,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,5,2025-10-28 07:50:00,13.86,C10057,United States,Web Store,Exact duplicate row
+INV500814,SKU501,Organic Matcha Gift Tin,Gourmet,1,2025-03-22 07:40:00,31.56,C10211,France,Web Store,Exact duplicate row
+INV500629,SKU204,Smart LED Desk Lamp,Home & Kitchen,4,2025-08-19 12:00:00,56.69,C10160,United Kingdom,Web Store,Exact duplicate row
+INV500096,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,5,2025-03-05 08:46:00,50.04,C10035,United States,Mobile App,Exact duplicate row
+INV500791,SKU101,Wireless Noise-Cancelling Headphones,Electronics,4,2025-08-26 09:52:00,80.8,C10208,United Kingdom,Mobile App,Exact duplicate row
+INV500075,SKU403,Desk Pad Vegan Leather,Stationery,2,2025-04-13 12:13:00,27.77,C10030,United Kingdom,Web Store,Exact duplicate row
+INV500431,SKU303,Polarized Classic Sunglasses,Accessories,5,2025-09-22 16:42:00,40.65,C10107,United States,Web Store,Exact duplicate row
+INV500618,SKU501,Organic Matcha Gift Tin,Gourmet,4,2025-08-06 06:04:00,30.73,C10157,France,Mobile App,Exact duplicate row
+INV500386,SKU403,Desk Pad Vegan Leather,Stationery,2,2024-11-21 18:00:00,28.89,C10100,Canada,Mobile App,Exact duplicate row
+INV500732,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-07-11 13:48:00,74.55,C10191,France,Mobile App,Exact duplicate row
+INV500628,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-07-16 12:00:00,22.69,C10160,United Kingdom,Web Store,Exact duplicate row
+INV500530,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,5,2025-08-24 07:29:00,30.56,C10129,United States,Mobile App,Exact duplicate row
+INV500820,SKU301,Merino Wool Crewneck Sweater,Apparel,5,2025-09-08 07:17:00,68.33,C10213,United Kingdom,Marketplace,Exact duplicate row
+INV500102,SKU401,Hardcover Dot-Grid Journal,Stationery,5,2025-05-06 15:01:00,16.57,C10037,United Kingdom,Web Store,Exact duplicate row
+INV500404,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,2,2025-07-26 11:59:00,40.61,C10102,United Kingdom,Marketplace,Exact duplicate row
+INV500456,SKU301,Merino Wool Crewneck Sweater,Apparel,2,2025-02-13 06:56:00,67.68,C10113,Germany,Web Store,Exact duplicate row
+INV500552,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-05-17 10:23:00,54.08,C10134,United States,Mobile App,Exact duplicate row
+INV500159,SKU204,Smart LED Desk Lamp,Home & Kitchen,2,2024-12-05 08:49:00,56.35,C10050,Germany,Mobile App,Exact duplicate row
+INV500436,SKU101,Wireless Noise-Cancelling Headphones,Electronics,2,2025-03-30 14:18:00,77.95,C10108,United Kingdom,Web Store,Exact duplicate row
+INV500816,SKU301,Merino Wool Crewneck Sweater,Apparel,2,2025-05-23 16:12:00,66.82,C10212,United Kingdom,Web Store,Exact duplicate row
+INV500160,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-01-16 08:49:00,21.64,C10050,Germany,Mobile App,Exact duplicate row
+INV500648,SKU304,Canvas Everyday Tote Bag,Accessories,2,2024-11-21 18:00:00,21.58,C10167,United Kingdom,Web Store,Exact duplicate row
+INV500382,SKU102,USB-C Fast Charging Hub,Electronics,1,2025-10-30 06:21:00,35.18,C10098,France,Web Store,Exact duplicate row
+INV500776,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-11-10 17:05:00,43.53,C10203,United States,Web Store,Exact duplicate row
+INV500690,SKU403,Desk Pad Vegan Leather,Stationery,5,2025-10-18 07:38:00,27.8,C10177,France,Marketplace,Exact duplicate row
+INV500341,SKU304,Canvas Everyday Tote Bag,Accessories,1,2024-12-05 12:24:00,21.08,C10093,United Kingdom,Web Store,Exact duplicate row
+INV500381,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,5,2025-09-15 06:21:00,42.24,C10098,France,Web Store,Exact duplicate row
+INV500259,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2025-07-01 06:18:00,14.56,C10073,Germany,Mobile App,Exact duplicate row
+INV500334,SKU101,Wireless Noise-Cancelling Headphones,Electronics,3,2025-08-09 14:37:00,82.0,C10089,United Kingdom,Mobile App,Exact duplicate row
+INV500084,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,2,2025-02-17 17:34:00,43.07,C10031,United Kingdom,Mobile App,Exact duplicate row
+INV500288,SKU301,Merino Wool Crewneck Sweater,Apparel,5,2025-05-01 11:22:00,71.2,C10080,United Kingdom,Web Store,Exact duplicate row
+INV500484,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-09-22 12:03:00,80.44,C10118,United States,Web Store,Exact duplicate row
+INV500750,SKU503,Cold Brew Concentrate Bottle,Gourmet,2,2024-11-21 18:00:00,20.27,C10197,United Kingdom,Web Store,Exact duplicate row
+INV505283,SKU301,Merino Wool Crewneck Sweater,Apparel,3,2025-02-05 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505511,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,3,2025-05-26 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505377,SKU401,Hardcover Dot-Grid Journal,Stationery,2,2025-10-26 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505414,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2025-08-01 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505553,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-02-06 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505492,SKU102,USB-C Fast Charging Hub,Electronics,2,2025-07-23 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505495,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,2,2025-04-17 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505386,SKU104,Mechanical Keyboard Compact,Electronics,3,2025-09-08 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505406,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,3,2025-03-27 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505298,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,2,2025-04-10 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505387,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-07-02 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505357,SKU303,Polarized Classic Sunglasses,Accessories,2,2025-01-31 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505479,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,2,2025-02-10 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505305,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-05-06 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505344,SKU501,Organic Matcha Gift Tin,Gourmet,3,2025-05-27 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505462,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-05-12 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505527,SKU101,Wireless Noise-Cancelling Headphones,Electronics,2,2025-09-11 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505328,SKU503,Cold Brew Concentrate Bottle,Gourmet,3,2024-12-19 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505507,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2025-05-25 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505438,SKU102,USB-C Fast Charging Hub,Electronics,1,2025-08-16 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505540,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2025-08-22 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505474,SKU102,USB-C Fast Charging Hub,Electronics,3,2025-07-25 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505326,SKU501,Organic Matcha Gift Tin,Gourmet,3,2025-08-19 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505275,SKU101,Wireless Noise-Cancelling Headphones,Electronics,2,2025-07-25 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505539,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-08-29 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505421,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,3,2025-04-10 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505525,SKU502,Artisan Dark Chocolate Box,Gourmet,2,2025-09-29 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505364,SKU503,Cold Brew Concentrate Bottle,Gourmet,2,2025-05-27 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505291,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2025-10-22 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505508,SKU503,Cold Brew Concentrate Bottle,Gourmet,3,2025-07-18 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505498,SKU204,Smart LED Desk Lamp,Home & Kitchen,3,2025-10-20 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505352,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-01-22 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505505,SKU403,Desk Pad Vegan Leather,Stationery,2,2025-07-28 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505455,SKU101,Wireless Noise-Cancelling Headphones,Electronics,3,2024-12-11 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505496,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-10-14 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505428,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-05-26 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505385,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,2,2025-07-11 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505295,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-05-01 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505449,SKU401,Hardcover Dot-Grid Journal,Stationery,2,2025-09-02 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505288,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2024-12-27 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505346,SKU503,Cold Brew Concentrate Bottle,Gourmet,3,2025-03-01 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505521,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-03-26 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505544,SKU503,Cold Brew Concentrate Bottle,Gourmet,2,2025-09-12 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505289,SKU403,Desk Pad Vegan Leather,Stationery,1,2025-02-25 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505489,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2025-07-24 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505510,SKU102,USB-C Fast Charging Hub,Electronics,2,2025-11-04 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505276,SKU102,USB-C Fast Charging Hub,Electronics,2,2025-01-17 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505384,SKU102,USB-C Fast Charging Hub,Electronics,2,2025-07-16 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505499,SKU301,Merino Wool Crewneck Sweater,Apparel,2,2025-08-29 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505282,SKU204,Smart LED Desk Lamp,Home & Kitchen,2,2025-09-21 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505349,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,3,2025-01-20 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505446,SKU302,Waterproof Commuter Backpack,Accessories,3,2025-01-03 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505354,SKU204,Smart LED Desk Lamp,Home & Kitchen,3,2025-08-02 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505301,SKU301,Merino Wool Crewneck Sweater,Apparel,3,2025-03-22 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505410,SKU302,Waterproof Commuter Backpack,Accessories,3,2025-09-16 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505528,SKU102,USB-C Fast Charging Hub,Electronics,3,2025-11-02 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505464,SKU302,Waterproof Commuter Backpack,Accessories,1,2024-12-12 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505314,SKU104,Mechanical Keyboard Compact,Electronics,3,2025-09-23 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505299,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,1,2025-03-09 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505535,SKU301,Merino Wool Crewneck Sweater,Apparel,2,2025-05-29 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505538,SKU304,Canvas Everyday Tote Bag,Accessories,2,2024-12-20 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505444,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-07-10 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505437,SKU101,Wireless Noise-Cancelling Headphones,Electronics,2,2025-09-16 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505459,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-02-27 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505287,SKU401,Hardcover Dot-Grid Journal,Stationery,3,2025-01-15 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505493,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,3,2025-07-08 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505330,SKU102,USB-C Fast Charging Hub,Electronics,1,2025-05-05 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505466,SKU304,Canvas Everyday Tote Bag,Accessories,2,2025-03-03 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505306,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,3,2025-08-02 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505278,SKU104,Mechanical Keyboard Compact,Electronics,3,2025-11-10 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505509,SKU101,Wireless Noise-Cancelling Headphones,Electronics,2,2025-10-26 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505533,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,2,2025-06-30 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505431,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-06-25 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505531,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,2,2025-09-16 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505523,SKU403,Desk Pad Vegan Leather,Stationery,2,2024-12-13 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505399,SKU502,Artisan Dark Chocolate Box,Gourmet,1,2025-01-02 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505480,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-08-01 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505503,SKU401,Hardcover Dot-Grid Journal,Stationery,3,2025-04-12 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505339,SKU303,Polarized Classic Sunglasses,Accessories,3,2025-08-18 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505356,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-08-22 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505365,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-02-08 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505400,SKU503,Cold Brew Concentrate Bottle,Gourmet,3,2025-04-28 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505382,SKU503,Cold Brew Concentrate Bottle,Gourmet,1,2025-10-10 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505337,SKU301,Merino Wool Crewneck Sweater,Apparel,3,2025-07-30 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505485,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-04-19 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505483,SKU303,Polarized Classic Sunglasses,Accessories,2,2025-06-16 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505458,SKU104,Mechanical Keyboard Compact,Electronics,2,2025-08-05 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505484,SKU304,Canvas Everyday Tote Bag,Accessories,2,2025-01-10 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505439,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,2,2024-12-20 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505448,SKU304,Canvas Everyday Tote Bag,Accessories,1,2025-03-07 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505286,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-08-29 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505419,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-09-11 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505550,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-09-11 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505512,SKU104,Mechanical Keyboard Compact,Electronics,3,2024-12-27 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505373,SKU301,Merino Wool Crewneck Sweater,Apparel,2,2025-08-14 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505452,SKU501,Organic Matcha Gift Tin,Gourmet,3,2025-07-29 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505279,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-09-04 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505358,SKU304,Canvas Everyday Tote Bag,Accessories,2,2025-06-19 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505374,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-10-29 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505394,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-10-22 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505323,SKU401,Hardcover Dot-Grid Journal,Stationery,2,2025-01-10 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505371,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,3,2025-05-01 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505481,SKU301,Merino Wool Crewneck Sweater,Apparel,3,2025-09-03 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505397,SKU403,Desk Pad Vegan Leather,Stationery,3,2025-10-02 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505520,SKU304,Canvas Everyday Tote Bag,Accessories,2,2025-07-25 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505303,SKU303,Polarized Classic Sunglasses,Accessories,3,2025-11-08 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505513,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2024-12-18 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505395,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-07-21 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505402,SKU102,USB-C Fast Charging Hub,Electronics,2,2025-10-17 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505350,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-10-17 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505343,SKU403,Desk Pad Vegan Leather,Stationery,1,2025-05-24 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505524,SKU501,Organic Matcha Gift Tin,Gourmet,3,2025-02-23 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505312,SKU102,USB-C Fast Charging Hub,Electronics,3,2025-01-17 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505546,SKU102,USB-C Fast Charging Hub,Electronics,3,2024-12-12 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505434,SKU501,Organic Matcha Gift Tin,Gourmet,1,2025-06-22 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505331,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,2,2025-08-08 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505292,SKU503,Cold Brew Concentrate Bottle,Gourmet,2,2025-06-13 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505341,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-02-06 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505391,SKU301,Merino Wool Crewneck Sweater,Apparel,2,2025-09-27 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505307,SKU403,Desk Pad Vegan Leather,Stationery,2,2025-02-12 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505308,SKU501,Organic Matcha Gift Tin,Gourmet,1,2025-08-20 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505467,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-01-21 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505548,SKU104,Mechanical Keyboard Compact,Electronics,3,2025-10-30 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505334,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-05-30 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505420,SKU102,USB-C Fast Charging Hub,Electronics,1,2025-05-04 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505456,SKU102,USB-C Fast Charging Hub,Electronics,3,2025-08-22 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505401,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-11-17 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505309,SKU502,Artisan Dark Chocolate Box,Gourmet,1,2025-10-07 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505442,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,3,2025-01-25 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505347,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-03-30 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505294,SKU102,USB-C Fast Charging Hub,Electronics,2,2025-10-24 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505422,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-08-31 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505472,SKU503,Cold Brew Concentrate Bottle,Gourmet,2,2025-09-08 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505541,SKU403,Desk Pad Vegan Leather,Stationery,3,2024-12-16 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505502,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-10-24 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505396,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,1,2025-03-19 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505465,SKU303,Polarized Classic Sunglasses,Accessories,1,2025-03-05 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505411,SKU303,Polarized Classic Sunglasses,Accessories,2,2025-05-28 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505501,SKU303,Polarized Classic Sunglasses,Accessories,3,2025-01-03 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505290,SKU501,Organic Matcha Gift Tin,Gourmet,1,2025-07-29 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505336,SKU204,Smart LED Desk Lamp,Home & Kitchen,3,2025-07-27 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505403,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-03-27 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505522,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2025-05-10 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505529,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-10-19 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505460,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2024-12-17 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505320,SKU302,Waterproof Commuter Backpack,Accessories,2,2024-12-16 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505469,SKU403,Desk Pad Vegan Leather,Stationery,1,2025-07-10 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505476,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-11-19 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505378,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,1,2025-08-15 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505381,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2024-12-10 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505375,SKU303,Polarized Classic Sunglasses,Accessories,1,2025-08-02 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505317,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,3,2025-02-20 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505277,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-09-03 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505318,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-10-21 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505332,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-08-04 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505543,SKU502,Artisan Dark Chocolate Box,Gourmet,2,2025-05-03 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505302,SKU302,Waterproof Commuter Backpack,Accessories,3,2025-08-06 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505500,SKU302,Waterproof Commuter Backpack,Accessories,3,2025-09-12 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505426,SKU204,Smart LED Desk Lamp,Home & Kitchen,2,2025-04-06 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505316,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-10-07 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505432,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,3,2025-01-11 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505427,SKU301,Merino Wool Crewneck Sweater,Apparel,3,2025-06-23 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505526,SKU503,Cold Brew Concentrate Bottle,Gourmet,2,2025-03-27 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505457,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,2,2025-08-04 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505370,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,3,2025-08-13 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505445,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-11-08 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505383,SKU101,Wireless Noise-Cancelling Headphones,Electronics,3,2025-01-18 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505390,SKU204,Smart LED Desk Lamp,Home & Kitchen,3,2025-02-25 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505404,SKU104,Mechanical Keyboard Compact,Electronics,2,2025-10-01 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505415,SKU403,Desk Pad Vegan Leather,Stationery,3,2025-06-25 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505429,SKU303,Polarized Classic Sunglasses,Accessories,3,2025-06-15 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505443,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,2,2025-07-02 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505413,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-10-28 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505362,SKU501,Organic Matcha Gift Tin,Gourmet,1,2024-12-28 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505423,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-10-17 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505359,SKU401,Hardcover Dot-Grid Journal,Stationery,2,2025-11-15 18:00:00,16.5,,United Kingdom,Web Store,Missing CustomerID
+INV505310,SKU503,Cold Brew Concentrate Bottle,Gourmet,1,2025-07-27 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505325,SKU403,Desk Pad Vegan Leather,Stationery,3,2025-07-18 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505532,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,3,2025-10-12 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505514,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,2,2025-05-20 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505441,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,2,2025-02-24 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505345,SKU502,Artisan Dark Chocolate Box,Gourmet,1,2025-04-28 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505360,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2025-02-12 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505435,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2025-11-16 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505486,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,1,2025-06-14 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505554,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-10-05 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505353,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,2,2025-01-04 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505542,SKU501,Organic Matcha Gift Tin,Gourmet,1,2025-01-26 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505351,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,3,2025-11-02 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505280,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,2,2025-08-10 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505453,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2025-03-13 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505389,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,3,2025-08-11 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505454,SKU503,Cold Brew Concentrate Bottle,Gourmet,1,2025-10-20 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505518,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-07-29 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505547,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2024-12-31 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505473,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2024-12-08 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505376,SKU304,Canvas Everyday Tote Bag,Accessories,2,2025-10-29 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505477,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,3,2025-09-12 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505285,SKU303,Polarized Classic Sunglasses,Accessories,2,2025-02-18 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505340,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-01-29 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505281,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,3,2024-12-20 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505433,SKU403,Desk Pad Vegan Leather,Stationery,2,2025-09-05 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505470,SKU501,Organic Matcha Gift Tin,Gourmet,3,2025-07-28 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505488,SKU501,Organic Matcha Gift Tin,Gourmet,3,2025-03-30 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505536,SKU302,Waterproof Commuter Backpack,Accessories,1,2025-03-03 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505515,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,2,2025-10-24 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505333,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,3,2025-03-28 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505551,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,3,2025-02-15 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505424,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,2,2025-06-03 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505372,SKU204,Smart LED Desk Lamp,Home & Kitchen,3,2025-01-29 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505552,SKU204,Smart LED Desk Lamp,Home & Kitchen,2,2025-03-30 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505300,SKU204,Smart LED Desk Lamp,Home & Kitchen,3,2025-01-02 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505319,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-01-15 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505409,SKU301,Merino Wool Crewneck Sweater,Apparel,3,2025-05-26 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505342,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2025-01-17 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505471,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2025-09-08 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505519,SKU303,Polarized Classic Sunglasses,Accessories,3,2025-04-21 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505284,SKU302,Waterproof Commuter Backpack,Accessories,1,2025-06-09 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505418,SKU503,Cold Brew Concentrate Bottle,Gourmet,3,2025-11-11 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505537,SKU303,Polarized Classic Sunglasses,Accessories,1,2025-11-02 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505313,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-01-31 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505475,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-08-01 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505393,SKU303,Polarized Classic Sunglasses,Accessories,1,2025-11-08 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505416,SKU501,Organic Matcha Gift Tin,Gourmet,2,2025-09-16 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505447,SKU303,Polarized Classic Sunglasses,Accessories,3,2025-07-06 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505517,SKU301,Merino Wool Crewneck Sweater,Apparel,3,2025-09-03 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505440,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-08-04 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505335,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,1,2025-09-19 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505355,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-10-26 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505348,SKU102,USB-C Fast Charging Hub,Electronics,2,2025-08-08 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505494,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-01-21 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505412,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-08-07 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505322,SKU304,Canvas Everyday Tote Bag,Accessories,1,2025-04-19 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505504,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,3,2025-10-24 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505363,SKU502,Artisan Dark Chocolate Box,Gourmet,3,2025-10-02 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505338,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-05-16 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505436,SKU503,Cold Brew Concentrate Bottle,Gourmet,2,2025-04-06 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505380,SKU501,Organic Matcha Gift Tin,Gourmet,2,2025-09-22 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505366,SKU102,USB-C Fast Charging Hub,Electronics,1,2025-08-08 18:00:00,34.5,,United Kingdom,Web Store,Missing CustomerID
+INV505324,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2025-08-24 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505327,SKU502,Artisan Dark Chocolate Box,Gourmet,2,2025-10-16 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505506,SKU501,Organic Matcha Gift Tin,Gourmet,3,2025-01-11 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505398,SKU501,Organic Matcha Gift Tin,Gourmet,2,2025-04-30 18:00:00,32.0,,United Kingdom,Web Store,Missing CustomerID
+INV505478,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-05-13 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505451,SKU403,Desk Pad Vegan Leather,Stationery,3,2025-07-05 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505311,SKU101,Wireless Noise-Cancelling Headphones,Electronics,3,2025-11-12 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505296,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-03-17 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505549,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,2,2024-12-29 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505482,SKU302,Waterproof Commuter Backpack,Accessories,2,2025-03-15 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505361,SKU403,Desk Pad Vegan Leather,Stationery,1,2025-04-07 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505463,SKU301,Merino Wool Crewneck Sweater,Apparel,3,2025-05-03 18:00:00,68.0,,United Kingdom,Web Store,Missing CustomerID
+INV505297,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,3,2025-01-31 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505321,SKU303,Polarized Classic Sunglasses,Accessories,3,2024-12-13 18:00:00,39.0,,United Kingdom,Web Store,Missing CustomerID
+INV505392,SKU302,Waterproof Commuter Backpack,Accessories,1,2025-01-30 18:00:00,74.5,,United Kingdom,Web Store,Missing CustomerID
+INV505379,SKU403,Desk Pad Vegan Leather,Stationery,2,2025-10-12 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505545,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-04-29 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505491,SKU101,Wireless Noise-Cancelling Headphones,Electronics,2,2025-02-14 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505468,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,3,2025-05-27 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505388,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,3,2025-08-06 18:00:00,24.99,,United Kingdom,Web Store,Missing CustomerID
+INV505497,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,2,2025-02-04 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505530,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-10-03 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505534,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-05-26 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505369,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-10-24 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505450,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,2,2025-02-12 18:00:00,14.0,,United Kingdom,Web Store,Missing CustomerID
+INV505304,SKU304,Canvas Everyday Tote Bag,Accessories,3,2025-08-10 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505293,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-10-20 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505405,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-07-04 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505367,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,3,2025-05-23 18:00:00,49.0,,United Kingdom,Web Store,Missing CustomerID
+INV505315,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,3,2025-11-14 18:00:00,42.0,,United Kingdom,Web Store,Missing CustomerID
+INV505368,SKU104,Mechanical Keyboard Compact,Electronics,2,2024-12-10 18:00:00,89.0,,United Kingdom,Web Store,Missing CustomerID
+INV505425,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,2,2025-02-21 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505490,SKU503,Cold Brew Concentrate Bottle,Gourmet,3,2025-03-09 18:00:00,19.5,,United Kingdom,Web Store,Missing CustomerID
+INV505417,SKU502,Artisan Dark Chocolate Box,Gourmet,1,2025-06-03 18:00:00,26.0,,United Kingdom,Web Store,Missing CustomerID
+INV505487,SKU403,Desk Pad Vegan Leather,Stationery,3,2025-06-11 18:00:00,28.0,,United Kingdom,Web Store,Missing CustomerID
+INV505329,SKU101,Wireless Noise-Cancelling Headphones,Electronics,2,2025-02-06 18:00:00,79.99,,United Kingdom,Web Store,Missing CustomerID
+INV505461,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,3,2024-12-17 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505430,SKU304,Canvas Everyday Tote Bag,Accessories,1,2025-08-05 18:00:00,22.0,,United Kingdom,Web Store,Missing CustomerID
+INV505407,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,2,2025-06-23 18:00:00,29.5,,United Kingdom,Web Store,Missing CustomerID
+INV505516,SKU204,Smart LED Desk Lamp,Home & Kitchen,2,2025-11-05 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505408,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-09-25 18:00:00,54.0,,United Kingdom,Web Store,Missing CustomerID
+INV505589,SKU502,Artisan Dark Chocolate Box,Gourmet,1,2025-04-24 18:00:00,0.0,C10059,United States,Web Store,Non-positive or invalid UnitPrice
+INV505563,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-07-08 18:00:00,0.0,C10033,United States,Web Store,Non-positive or invalid UnitPrice
+INV505571,SKU502,Artisan Dark Chocolate Box,Gourmet,1,2025-05-20 18:00:00,0.0,C10041,United States,Web Store,Non-positive or invalid UnitPrice
+INV505580,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-09-23 18:00:00,-12.5,C10050,United States,Web Store,Non-positive or invalid UnitPrice
+INV505560,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-05-04 18:00:00,-12.5,C10030,United States,Web Store,Non-positive or invalid UnitPrice
+INV505570,SKU501,Organic Matcha Gift Tin,Gourmet,1,2025-10-15 18:00:00,-12.5,C10040,United States,Web Store,Non-positive or invalid UnitPrice
+INV505588,SKU501,Organic Matcha Gift Tin,Gourmet,1,2025-02-21 18:00:00,-12.5,C10058,United States,Web Store,Non-positive or invalid UnitPrice
+INV505575,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-08-08 18:00:00,0.0,C10045,United States,Web Store,Non-positive or invalid UnitPrice
+INV505559,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-09-16 18:00:00,0.0,C10029,United States,Web Store,Non-positive or invalid UnitPrice
+INV505569,SKU403,Desk Pad Vegan Leather,Stationery,1,2025-06-24 18:00:00,0.0,C10039,United States,Web Store,Non-positive or invalid UnitPrice
+INV505557,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-04-26 18:00:00,0.0,C10027,United States,Web Store,Non-positive or invalid UnitPrice
+INV505587,SKU403,Desk Pad Vegan Leather,Stationery,1,2025-05-24 18:00:00,0.0,C10057,United States,Web Store,Non-positive or invalid UnitPrice
+INV505591,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-04-10 18:00:00,0.0,C10061,United States,Web Store,Non-positive or invalid UnitPrice
+INV505599,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-08-28 18:00:00,0.0,C10069,United States,Web Store,Non-positive or invalid UnitPrice
+INV505565,SKU303,Polarized Classic Sunglasses,Accessories,1,2025-03-04 18:00:00,0.0,C10035,United States,Web Store,Non-positive or invalid UnitPrice
+INV505576,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-08-29 18:00:00,-12.5,C10046,United States,Web Store,Non-positive or invalid UnitPrice
+INV505584,SKU304,Canvas Everyday Tote Bag,Accessories,1,2025-10-10 18:00:00,-12.5,C10054,United States,Web Store,Non-positive or invalid UnitPrice
+INV505582,SKU302,Waterproof Commuter Backpack,Accessories,1,2025-03-16 18:00:00,-12.5,C10052,United States,Web Store,Non-positive or invalid UnitPrice
+INV505572,SKU503,Cold Brew Concentrate Bottle,Gourmet,1,2025-02-06 18:00:00,-12.5,C10042,United States,Web Store,Non-positive or invalid UnitPrice
+INV505566,SKU304,Canvas Everyday Tote Bag,Accessories,1,2025-09-18 18:00:00,-12.5,C10036,United States,Web Store,Non-positive or invalid UnitPrice
+INV505564,SKU302,Waterproof Commuter Backpack,Accessories,1,2025-02-06 18:00:00,-12.5,C10034,United States,Web Store,Non-positive or invalid UnitPrice
+INV505558,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-04-16 18:00:00,-12.5,C10028,United States,Web Store,Non-positive or invalid UnitPrice
+INV505562,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-02-17 18:00:00,-12.5,C10032,United States,Web Store,Non-positive or invalid UnitPrice
+INV505592,SKU102,USB-C Fast Charging Hub,Electronics,1,2025-05-20 18:00:00,-12.5,C10062,United States,Web Store,Non-positive or invalid UnitPrice
+INV505590,SKU503,Cold Brew Concentrate Bottle,Gourmet,1,2025-05-12 18:00:00,-12.5,C10060,United States,Web Store,Non-positive or invalid UnitPrice
+INV505574,SKU102,USB-C Fast Charging Hub,Electronics,1,2025-08-31 18:00:00,-12.5,C10044,United States,Web Store,Non-positive or invalid UnitPrice
+INV505555,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-07-01 18:00:00,0.0,C10025,United States,Web Store,Non-positive or invalid UnitPrice
+INV505578,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-07-14 18:00:00,-12.5,C10048,United States,Web Store,Non-positive or invalid UnitPrice
+INV505595,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-07-05 18:00:00,0.0,C10065,United States,Web Store,Non-positive or invalid UnitPrice
+INV505583,SKU303,Polarized Classic Sunglasses,Accessories,1,2025-03-24 18:00:00,0.0,C10053,United States,Web Store,Non-positive or invalid UnitPrice
+INV505585,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-09-09 18:00:00,0.0,C10055,United States,Web Store,Non-positive or invalid UnitPrice
+INV505586,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,1,2025-07-09 18:00:00,-12.5,C10056,United States,Web Store,Non-positive or invalid UnitPrice
+INV505594,SKU104,Mechanical Keyboard Compact,Electronics,1,2025-01-26 18:00:00,-12.5,C10064,United States,Web Store,Non-positive or invalid UnitPrice
+INV505567,SKU401,Hardcover Dot-Grid Journal,Stationery,1,2025-10-14 18:00:00,0.0,C10037,United States,Web Store,Non-positive or invalid UnitPrice
+INV505568,SKU402,Fine-Tip Gel Pen Set (12 Pack),Stationery,1,2025-02-19 18:00:00,-12.5,C10038,United States,Web Store,Non-positive or invalid UnitPrice
+INV505596,SKU202,Insulated Stainless Travel Tumbler,Home & Kitchen,1,2025-11-09 18:00:00,-12.5,C10066,United States,Web Store,Non-positive or invalid UnitPrice
+INV505579,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,1,2025-08-06 18:00:00,0.0,C10049,United States,Web Store,Non-positive or invalid UnitPrice
+INV505556,SKU102,USB-C Fast Charging Hub,Electronics,1,2025-05-19 18:00:00,-12.5,C10026,United States,Web Store,Non-positive or invalid UnitPrice
+INV505593,SKU103,Ergonomic Aluminum Laptop Stand,Electronics,1,2025-02-14 18:00:00,0.0,C10063,United States,Web Store,Non-positive or invalid UnitPrice
+INV505598,SKU204,Smart LED Desk Lamp,Home & Kitchen,1,2025-08-13 18:00:00,-12.5,C10068,United States,Web Store,Non-positive or invalid UnitPrice
+INV505577,SKU201,Ceramic Pour-Over Coffee Set,Home & Kitchen,1,2025-06-10 18:00:00,0.0,C10047,United States,Web Store,Non-positive or invalid UnitPrice
+INV505573,SKU101,Wireless Noise-Cancelling Headphones,Electronics,1,2025-05-22 18:00:00,0.0,C10043,United States,Web Store,Non-positive or invalid UnitPrice
+INV505581,SKU301,Merino Wool Crewneck Sweater,Apparel,1,2025-11-07 18:00:00,0.0,C10051,United States,Web Store,Non-positive or invalid UnitPrice
+INV505561,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,1,2025-11-02 18:00:00,0.0,C10031,United States,Web Store,Non-positive or invalid UnitPrice
+INV505597,SKU203,Bamboo Kitchen Organizer Tray,Home & Kitchen,1,2025-01-26 18:00:00,0.0,C10067,United States,Web Store,Non-positive or invalid UnitPrice
